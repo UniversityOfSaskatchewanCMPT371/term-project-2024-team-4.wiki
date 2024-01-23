@@ -1,6 +1,6 @@
 Welcome to the term-project-2024-team-4 wiki!
 
-Project Chosen : Projectile Point Identification Guide/ Lithic Database
+**Projectile Point Identification Guide/ Lithic Database**
 
 # Current Team Positions
 Project Manager: Nisarg Chaudhary, Jewel Magcawas (shadow)
@@ -19,7 +19,7 @@ Build Master: Danielle Powell, John Lecegues
 
 Triage Team: Funmise Adebowale, Dhruv Prakashbhai Chaudhari , Jorden Whitenect
 
-Links to Deliverable
+## Links to Deliverable
 
 [Incremental Deliverable 0](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Incremental-Deliverable-0)
 
