@@ -1,5 +1,5 @@
 
-# Description of chosen project
+# Description of Chosen Project
 
 Project Chosen: Projectile Identification Guide/ Lithic Database
 
