@@ -27,7 +27,7 @@ Technology Stack
 
 Frontend - REACTJS framework using JavaScript
 
-BACKEND -  RESTful API using DJango
+Backend -  RESTful API using DJango
 
 # Process Component
 
