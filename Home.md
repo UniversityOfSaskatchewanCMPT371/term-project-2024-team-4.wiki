@@ -1,16 +1,16 @@
-# Welcome to the term-project-2024-team-4 wiki!
+Welcome to the term-project-2024-team-4 wiki!
 
-## Project Chosen : Projectile Point Identification Guide/ Lithic Database
+Project Chosen : Projectile Point Identification Guide/ Lithic Database
 
 # Current Team Positions
-
-## Project Manager
-## Dev Lead
-## Test Lead
-## Dev Team Members:
-## Test Members:
-## Risk Manager:
-## Build Master:
+Project Manager: Nisarg Chaudhary, Jewel Magcawas (shadow)
+Dev Lead: Funmise Adebowale 
+Dev Team Members: Dhruv Prakashbhai Chaudhari, Brayden Johnstone, Utsav Rajeshkumar Golakiya, Jeffrey
+Test Lead: Danielle Powell
+Test Team Members: John Lecegues, Adam, Kelly, Jorden Whitenect
+Risk Officers: Jewel Magcawas, Adam Stanger (shadow)
+Build Master: Danielle Powell, John Lecegues
+Triage Team: Funmise Adebowale, Dhruv Prakashbhai Chaudhari , Jorden Whitenect
 
 Links to Deliverable
 
