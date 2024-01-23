@@ -14,21 +14,23 @@ Key Features:
 # Software Architecture 
 
 
-# process component
+# Process Component
 
-# issue tracking
+# Issue Tracking
 Team 4 will be using github issues for issue tracking. This will be done using 
 1. Labels : issues will be put into groups of to do, currently doing and done
 2. Milestones: Each team member will set project milestones that they need to complete to contribute the success of the project.
 
-# wiki pages
+# Wiki Pages
 Team 4 will use the wiki pages that are separated into each deliverable and sub headings of what needs to be done for each deliverable. The "Home" wiki contains the name of the project, current team positions (will be updated for each deliverable) and links to incremental deliverables and their content. Each wiki page will also contain the new list of team positions and a section containing each team members contribution for that deliverable.
 
-# continuous integration
+# Continuous Integration
+Using the
 
-# smoke test and status reporting mechanisms
+# Smoke Test and Status Reporting Mechanisms
+We
 
-# version control structure
+# Version Control Structure
 Each member will make a clone of the git repository that contains the following:
 * Main/Master branch
 * Development Branch 
@@ -36,7 +38,11 @@ Each member will make a clone of the git repository that contains the following:
 * Individual team member Branch 
 > Each team member will have an individual branch in which they will work on and after code is written and unit tests are successful, code is pushed to the development branch.
 * Triage Branch
-> The branch will be used by the triage team to fix any errors made in code.
+> will be used by the triage team to fix any errors made in code.
 
 
-# tools (e.g., for mocking, GUI testing, logging, persistence, etc.)
+# Tools (e.g., for mocking, GUI testing, logging, persistence, etc.)
+* GUI Testing
+> DJango test client
+* Persistence
+> SQLite and Spike Prototype
