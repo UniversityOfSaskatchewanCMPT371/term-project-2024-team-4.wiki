@@ -1,6 +1,8 @@
 
 # Description of chosen project
+
 Project Chosen: Projectile Identification Guide/ Lithic Database
+
 The project aims to develop a modernized and more feature-rich replacement to the existing system. The new system will offer enhanced functionality, improved data presentation, and an advanced search feature for users interested in projectile points and lithic artifacts.
 
 Key Features:
