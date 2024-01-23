@@ -14,13 +14,19 @@ Key Features:
 
 
 # Software Architecture 
+
 * Will be using the the MVT architecture in order to efficiently manage and access data
+
 > Model - access and manage data
+
 > View - handles the presentation logic
+
 > Template - deals with the user interface and presentation
 
 Technology Stack
+
 Frontend - REACTJS framework using JavaScript
+
 BACKEND -  RESTful API using DJango
 
 # Process Component
