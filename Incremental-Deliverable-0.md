@@ -88,3 +88,11 @@ Each member will make a clone of the git repository that contains the following:
 > 
 * Persistence
 > SQLite and Spike Prototype
+
+# Risk List
+
+[Risk List.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14029102/Risk.List.pdf)
+
+# Contributions
+- Everyone participated on working on the slides
+- Danielle: Set up and organized Wiki Pages
