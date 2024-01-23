@@ -53,7 +53,9 @@ Team 4 will be using both Manual and Automated Smoke Test in order to somewhat c
 ### Automated Smoke Test
 * The mechanisms for automated smoke test are not finalized, however, the most likely options are:
 > https://bugbug.io/
+
 > https://uilicious.com/
+
 > https://www.rainforestqa.com/
 
 
@@ -72,6 +74,8 @@ Each member will make a clone of the git repository that contains the following:
 * Main/Master branch
 * Development Branch 
 > The branch will contain all of the successful code.
+* Testing branch
+> Successful testing and code will be done and pushed to this branch
 * Individual team member Branch 
 > Each team member will have an individual branch in which they will work on and after code is written and unit tests are successful, code is pushed to the development branch.
 * Triage Branch
