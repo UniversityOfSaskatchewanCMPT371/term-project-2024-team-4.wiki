@@ -1,6 +1,6 @@
 Welcome to the term-project-2024-team-4 wiki!
 
-**Projectile Point Identification Guide/ Lithic Database**
+               **Projectile Point Identification Guide/ Lithic Database**
 
 # Current Team Positions
 Project Manager: Nisarg Chaudhary, Jewel Magcawas (shadow)
