@@ -11,7 +11,7 @@ Dev Team Members: Dhruv Prakashbhai Chaudhari, Brayden Johnstone, Utsav Rajeshku
 
 Test Lead: Danielle Powell
 
-Test Team Members: John Lecegues, Adam, Kelly, Jorden Whitenect
+Test Team Members: John Lecegues, Adam Stanger, Kelly Neuda, Jorden Whitenect
 
 Risk Officers: Jewel Magcawas, Adam Stanger (shadow)
 
