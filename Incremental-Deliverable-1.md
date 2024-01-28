@@ -13,9 +13,9 @@
 * Triage Team: Funmise Adebowale, Dhruv Prakashbhai Chaudhari , Jorden Whitenect
 
 # Technology Stack
-Frontend: React
-Backend: Django
-Database: PostgreSQL
+* Frontend: React
+* Backend: Django
+* Database: PostgreSQL
 
 # Test Report
 # Risk Management Plan 
