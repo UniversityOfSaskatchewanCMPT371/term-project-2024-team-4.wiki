@@ -8,6 +8,7 @@
 
 * [ID1 Meeting Logs.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14076993/ID1.Meeting.Logs.pdf)
 * [ID1 Risks List.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14076994/ID1.Risks.List.pdf)
+* [ID1 UI Mockup Video](https://drive.google.com/drive/folders/1O-jqZEzUDnT0n6EGcRlIen_-WzsFtp5R)
 
 ### Prototypes Information/Report
 * [Jeffrey_Prototype_Info.docx](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14077006/Jeffrey_Prototype_Info.docx)
