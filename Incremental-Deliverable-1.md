@@ -12,7 +12,11 @@
 * Build Master: Danielle Powell, John Lecegues
 * Triage Team: Funmise Adebowale, Dhruv Prakashbhai Chaudhari , Jorden Whitenect
 
-# Features completed from backlog
+# Technology Stack
+Frontend: React
+Backend: Django
+Database: PostgreSQL
+
 # Test Report
 # Risk Management Plan 
 [ID1 Risks List.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14074431/ID1.Risks.List.pdf)
@@ -21,6 +25,7 @@
 1. Jewel - Researched GUI testing programs, Smoke-testing plan, and updated the Risk list from ID0 with Adam. Participated on presentation creation, ID2 planning and Heuristic Evaluation of UI Mock. [ID1 Risks List.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14074431/ID1.Risks.List.pdf)
 [Smoke Test.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072570/Smoke.Test.pdf)
 [GUI Testing Programs (1).pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072571/GUI.Testing.Programs.1.pdf)] 
+2. Nisarg - Assigned and overviewed the tasks for ID1, made a plan for ID2, met with teams and stakeholders, and created a formal requirements document from the current information, working on team engagement. 
 
 # Future deliverable plan (features to work on)
 For ID2, we will be working on the WebApp's
