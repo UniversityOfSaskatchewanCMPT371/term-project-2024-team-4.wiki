@@ -5,6 +5,15 @@ Currently empty
 [Available Reports for Incremental Deliverable 1](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/ID1_REPORTS)
 
 # Updated team positions according to deliverable
+* Project Manager: Nisarg Chaudhary, Jewel Magcawas (shadow)
+* Dev Lead: Funmise Adebowale
+* Dev Team Members: Dhruv Prakashbhai Chaudhari, Brayden Johnstone, Utsav Rajeshkumar Golakiya, Jeffrey
+* Test Lead: Danielle Powell
+* Test Team Members: John Lecegues, Adam Stanger, Kelly Neuda, Jorden Whitenect
+* Risk Officers: Jewel Magcawas, Adam Stanger (shadow)
+* Build Master: Danielle Powell, John Lecegues
+* Triage Team: Funmise Adebowale, Dhruv Prakashbhai Chaudhari , Jorden Whitenect
+
 # Features completed from backlog
 # Test Report
 # Risk Management Plan 
@@ -16,4 +25,12 @@ Currently empty
 [GUI Testing Programs (1).pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072571/GUI.Testing.Programs.1.pdf)] 
 
 # Future deliverable plan (features to work on)
+For ID2, we will be working on the WebApp's
+1. DB Setup/Schema
+2. Admin, user roles, and authorization
+3. Export/Import (csv, json)
+4. Diagrams
+5. Image processing
+
 # Agile Process retrospective
+[CMPT 371 - Retrospective for ID1.csv](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14076933/CMPT.371.-.Retrospective.for.ID1.csv)
