@@ -1,4 +1,15 @@
 # ID0 Artifacts
+
+* Rough Draft Requirements from Stakeholder: 
+[requirements16.md](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14077013/requirements16.md)
+* Reformatted Requirements Form: 
+[Formal Requirements.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14077015/Formal.Requirements.pdf)
+
+
 * [ID1 Meeting Logs.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14076993/ID1.Meeting.Logs.pdf)
 * [ID1 Risks List.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14076994/ID1.Risks.List.pdf)
 
+### Prototypes Information/Report
+* [Jeffrey_Prototype_Info.docx](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14077006/Jeffrey_Prototype_Info.docx)
+* [Utsav_Prototype_Info.docx](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14077007/Utsav_Prototype_Info.docx)
+* [Dhruv_Prototype_Info.docx](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14077008/Dhruv_Prototype_Info.docx)
