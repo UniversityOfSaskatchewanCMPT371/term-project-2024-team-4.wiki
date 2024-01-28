@@ -1,5 +1,9 @@
 # Report and Artifacts
 
+# Link to Google Drive
+We are using google drive to share all our files and resources for the deliverable.
+[Google Drive - Team 4](https://drive.google.com/drive/folders/1vMJWOnJlYHKcznUsM7-K0QrZfmcfyk0F?usp=sharing)
+
 [Available Reports and Artifacts for Incremental Deliverable 1](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/ID1_REPORTS)
 
 # Updated team positions according to deliverable
