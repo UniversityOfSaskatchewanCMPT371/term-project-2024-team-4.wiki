@@ -1,5 +1,3 @@
-Currently empty
-
 # Report and Artifacts
 
 [Available Reports and Artifacts for Incremental Deliverable 1](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/ID1_REPORTS)
