@@ -1,4 +1,20 @@
 # Report and Artifacts
+For ID1 our team worked hard and learned some new technologies. We also kept our learning process parallel with the development of prototypes. Our team has created 4 different kinds of prototypes, each focuses on different aspects of the app, different technology stack. The main motivation was to improve our understanding about the technologies we are using and trying out functionalities which seemed difficult at time. 
+The files we submitted:
+- UI mock up video
+- Code Inspection Checklist
+- GUI testing programs
+- Testing Resources
+- Test Report for ID1
+- ID1 meeting logs
+- Risk List
+- Smoke Test
+- Prototype-info (FOLDER)
+  - Each prototype information file
+  - Why we chose our technologies?
+- Requirements (FOLDER)
+  - Formal Requirements by our team
+  - Requirement.md document by stakeholder
 
 # Link to Google Drive
 We are using google drive to share all our files and resources for the deliverable.
