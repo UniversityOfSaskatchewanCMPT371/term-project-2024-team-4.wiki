@@ -25,16 +25,14 @@ Click on the link and head to the respective deliverable folder - ID1
 # Test Report
 [CMPT 371 - TEAM 4 CODE INSPECTION CHECKLIST.xlsx](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14078901/CMPT.371.-.TEAM.4.CODE.INSPECTION.CHECKLIST.xlsx)
 * [Smoke_Test_Plan_Idea.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072570/Smoke.Test.pdf)
-* [GUI_Testing_Programs.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072571/GUI.Testing.Programs.1.pdf)] 
+* [GUI_Testing_Programs.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072571/GUI.Testing.Programs.1.pdf) 
 
 
 # Risk Management Plan 
 [ID1 Risks List.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14074431/ID1.Risks.List.pdf)
 
 # Contributions
-1. Jewel - Researched GUI testing programs, Smoke-testing plan, and updated the Risk list from ID0 with Adam. Participated on presentation creation, ID2 planning and Heuristic Evaluation of UI Mock. [ID1 Risks List.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14074431/ID1.Risks.List.pdf)
-[Smoke Test.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072570/Smoke.Test.pdf)
-[GUI Testing Programs (1).pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072571/GUI.Testing.Programs.1.pdf)] 
+1. Jewel - Researched GUI testing programs, Smoke-testing plan, and updated the Risk list from ID0 with Adam. Participated on presentation creation, ID2 planning and Heuristic Evaluation of UI Mock.
 2. Nisarg - Assigned and overviewed the tasks for ID1, made a plan for ID2, met with teams and stakeholders, and created a formal requirements document from the current information, working on team engagement.
 3. Kelly - Looked into Logging and Mocking mechanisms, assisted in designing a med-fidelity UI mockup using usability heuristics, provided sample Test Matrix and Code Inspection guide, testability and code inspection of spike prototypes, and will continue getting acquainted with ReactJS and Django for ID2.
 4. Adam - Assisted Jewel in risk identification and updating risk list from ID0, Assisted in designing a medium-fidelity UI mock-up, Participated in a heuristic evaluation of the UI mock-up, Assisted in evaluating testability of spike prototypes and inspecting prototype code, Will continue to get familiar with React and Django for ID2
