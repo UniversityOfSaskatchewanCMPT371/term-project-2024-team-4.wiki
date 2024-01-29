@@ -41,6 +41,7 @@ Click on the link and head to the respective deliverable folder - ID1
 6. Jorden - Researched available testing options for the chosen tech. Completed tutorials to learn about Django, React and Bootstrap. 
 7. Jeffrey - create spike prototype with ReactRJ and Django to achieve the user's basic requirement and implement unit test as well. To learn how to connect Django to PostgreSQL.
 8. John - Researched testing tools and methodologies. Worked on a medium-fidelity UI mockup. Assisted in provided sample Test Matrix and Code Inpsection guide and code inspection of spiked prototypes. Researched and worked on CI pipeline on a test repository, to be later put in the project repository.
+9. Babz - Researched our technologies. Worked on a prototype with requirements and documentation. Created product backlog.
 # Future deliverable plan (features to work on)
 For ID2, we will be working on the WebApp's
 1. DB Setup/Schema
