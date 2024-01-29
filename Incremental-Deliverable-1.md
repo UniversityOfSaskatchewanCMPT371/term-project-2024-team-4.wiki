@@ -23,6 +23,9 @@ Click on the link and head to the respective deliverable folder - ID1
 * Database: PostgreSQL
 
 # Test Report
+[CMPT 371 - TEAM 4 CODE INSPECTION CHECKLIST.xlsx](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14078901/CMPT.371.-.TEAM.4.CODE.INSPECTION.CHECKLIST.xlsx)
+
+
 # Risk Management Plan 
 [ID1 Risks List.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14074431/ID1.Risks.List.pdf)
 
