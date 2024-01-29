@@ -36,6 +36,7 @@ Click on the link and head to the respective deliverable folder - ID1
 2. Nisarg - Assigned and overviewed the tasks for ID1, made a plan for ID2, met with teams and stakeholders, and created a formal requirements document from the current information, working on team engagement.
 3. Kelly - Looked into Logging and Mocking mechanisms, assisted in designing a med-fidelity UI mockup using usability heuristics, provided sample Test Matrix and Code Inspection guide, testability and code inspection of spike prototypes, and will continue getting acquainted with ReactJS and Django for ID2.
 4. Adam - Assisted Jewel in risk identification and updating risk list from ID0, Assisted in designing a medium-fidelity UI mock-up, Participated in a heuristic evaluation of the UI mock-up, Assisted in evaluating testability of spike prototypes and inspecting prototype code, Will continue to get familiar with React and Django for ID2
+5. Brayden - Learned how to use Django, some React, and PostgreSQL. Helped plan what Spike prototypes needed to be created. 
 
 # Future deliverable plan (features to work on)
 For ID2, we will be working on the WebApp's
