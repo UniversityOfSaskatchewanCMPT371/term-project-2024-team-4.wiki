@@ -59,6 +59,7 @@ Click on the link and head to the respective deliverable folder - ID1
 8. John - Researched testing tools and methodologies. Worked on a medium-fidelity UI mockup. Assisted in provided sample Test Matrix and Code Inpsection guide and code inspection of spiked prototypes. Researched and worked on CI pipeline on a test repository, to be later put in the project repository.
 9. Babz - Researched our technologies. Worked on a prototype with requirements and documentation. Created product backlog.
 10. Dhruv - I learned how to use Django and PostgreSQL and combined them with React to create a prototype with 2-3 functions. I also filled out a form to reflect on the process, made a guide for the test team to set up the system, wrote a document for unit testing, and explained the entire prototype in another document.
+11. Danielle - Reasearched different types of smoking mechanisms, delegated work to members of the testing team, Conducted heuristic evaluation and created the test matrix and the code inspection checklist with the help of the testing team. Created the test report. Implemented web hooks into the team's discord for git issues, pull requests, wiki updates and pushes. Also created wiki pages for each deliverable reports
 # Future deliverable plan (features to work on)
 For ID2, we will be working on the WebApp's
 1. DB Setup/Schema
