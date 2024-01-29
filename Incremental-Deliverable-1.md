@@ -38,6 +38,7 @@ Click on the link and head to the respective deliverable folder - ID1
 4. Adam - Assisted Jewel in risk identification and updating risk list from ID0, Assisted in designing a medium-fidelity UI mock-up, Participated in a heuristic evaluation of the UI mock-up, Assisted in evaluating testability of spike prototypes and inspecting prototype code, Will continue to get familiar with React and Django for ID2
 5. Brayden - Learned how to use Django, some React, and PostgreSQL. Helped plan what Spike prototypes needed to be created. 
 6. Jorden - Researched available testing options for the chosen tech. Completed tutorials to learn about Django, React and Bootstrap. 
+7. Jeffrey - create spike prototype with ReactRJ and Django to achieve the user's basic requirement and implement unit test as well. To learn how to connect Django to PostgreSQL.
 # Future deliverable plan (features to work on)
 For ID2, we will be working on the WebApp's
 1. DB Setup/Schema
