@@ -58,6 +58,7 @@ Click on the link and head to the respective deliverable folder - ID1
 7. Jeffrey - create spike prototype with ReactRJ and Django to achieve the user's basic requirement and implement unit test as well. To learn how to connect Django to PostgreSQL.
 8. John - Researched testing tools and methodologies. Worked on a medium-fidelity UI mockup. Assisted in provided sample Test Matrix and Code Inpsection guide and code inspection of spiked prototypes. Researched and worked on CI pipeline on a test repository, to be later put in the project repository.
 9. Babz - Researched our technologies. Worked on a prototype with requirements and documentation. Created product backlog.
+10. Dhruv - I learned how to use Django and PostgreSQL and combined them with React to create a prototype with 2-3 functions. I also filled out a form to reflect on the process, made a guide for the test team to set up the system, wrote a document for unit testing, and explained the entire prototype in another document.
 # Future deliverable plan (features to work on)
 For ID2, we will be working on the WebApp's
 1. DB Setup/Schema
