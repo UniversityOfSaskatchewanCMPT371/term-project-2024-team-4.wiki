@@ -23,6 +23,7 @@ Click on the link and head to the respective deliverable folder - ID1
 * Database: PostgreSQL
 
 # Test Report
+[ID1-TestReport.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14079571/ID1-TestReport.pdf)
 [CMPT 371 - TEAM 4 CODE INSPECTION CHECKLIST.xlsx](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14078901/CMPT.371.-.TEAM.4.CODE.INSPECTION.CHECKLIST.xlsx)
 * [Smoke_Test_Plan_Idea.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072570/Smoke.Test.pdf)
 * [GUI_Testing_Programs.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14072571/GUI.Testing.Programs.1.pdf) 
