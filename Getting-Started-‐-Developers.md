@@ -46,14 +46,16 @@ Follow these steps to get your development environment set up:
 
 ### Local Configuration
 1. Set up PostgreSQL
-- Install [PostgreSQL](https://www.postgresql.org/download/) on your local machine and create the database you would like to use.
+- Install [PostgreSQL](https://www.postgresql.org/download/) on your local machine and create a user and the database you would like to use.
+- Make sure the user you would like to use has the necessary permissions. A superuser would work best.
 2. Environment Configuration
-- Create a `.env` file in the backend directory with the necessary environment variables
+- Create a `.env` file in the backend root directory with the necessary environment variables
    ```makefile
-   DB_NAME=your_database_name
-   DB_USER=username
-   DB_PASS=password
-   DB_HOST=localhost
+   DB_DIALECT=postgres (**must be postgres**)
+   DB_NAME=$database_name
+   DB_USER=$username
+   DB_PASS=$password
+   DB_HOST=localhost (**must be localhost**)
 
 ### Dockerized Configuration
 1. Useful Docker Commands
