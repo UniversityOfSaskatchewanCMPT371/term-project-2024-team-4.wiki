@@ -79,7 +79,8 @@ Follow these steps to get your development environment set up:
 - During startup, you will see 4 colour-coded services that represent their logs
 2. Once started, the backend will run on `http://localhost:3000`, and the frontend will run on `http://localhost:8080`
 
-#### Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions to access database via PGAdmin4:
+#### Accessing Database using PGAdmin4 Service
+Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions to access database via PGAdmin4:
 1. Head to `http://localhost:5050`
 2. Enter credentials specified in `docker-compose.yaml`
 - At default it will be username: `admin@admin.com` and password: `root`
