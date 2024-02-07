@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started for Developers
 
 ## Table of Contents
 - [Prerequisites](#prerequisites)
