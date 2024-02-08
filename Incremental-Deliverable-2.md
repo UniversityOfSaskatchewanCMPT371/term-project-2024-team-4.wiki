@@ -14,6 +14,8 @@
 * Database: PostgreSQL
 
 # Activity Log
+[Database_Design.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14215403/Database_Design.pdf)
+
 
 # Development Reports
 
