@@ -7,11 +7,11 @@ Project Manager: Nisarg Chaudhary, Jewel Magcawas (shadow)
 
 Dev Lead: Funmise Adebowale 
 
-Dev Team Members: Dhruv Prakashbhai Chaudhari, Brayden Johnstone, Utsav Rajeshkumar Golakiya, Jeffrey
+Dev Team Members: John Lecegues, Adam Stanger, Kelly Neuda, Jorden Whitenect, Jewel Magcawas
 
 Test Lead: Danielle Powell
 
-Test Team Members: John Lecegues, Adam Stanger, Kelly Neuda, Jorden Whitenect
+Test Team Members: Dhruv Prakashbhai Chaudhari, Brayden Johnstone, Utsav Rajeshkumar Golakiya, Jeffrey
 
 Risk Officers: Jewel Magcawas, Adam Stanger (shadow)
 
