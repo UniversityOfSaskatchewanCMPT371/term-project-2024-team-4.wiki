@@ -15,7 +15,7 @@ Test Team Members: Dhruv Prakashbhai Chaudhari, Brayden Johnstone, Utsav Rajeshk
 
 Risk Officers: Jewel Magcawas, Adam Stanger (shadow)
 
-Build Master: Danielle Powell, John Lecegues
+Build Master: John Lecegues, Danielle Powell (shadow)
 
 Triage Team: Funmise Adebowale, Dhruv Prakashbhai Chaudhari , Jorden Whitenect
 
