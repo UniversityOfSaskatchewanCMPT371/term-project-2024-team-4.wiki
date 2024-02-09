@@ -63,7 +63,7 @@ Follow these steps to get your development environment set up:
 - `docker-compose up`: starts the container
 - `docker-compose down`: stop the container
 - `docker-compose ps`: list running containers
-- `docker-compose exec <service-name> /bin/bash`: access the bash terminal to interact with the container
+- `docker-compose exec <service-name> bash`: access the bash terminal to interact with the container
 - `docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1`: special script to find ip of containers' postgres service
 
 ## Running the Application
