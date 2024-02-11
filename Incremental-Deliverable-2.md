@@ -13,6 +13,8 @@
 * Backend: Express (NodeJS)
 * Database: PostgreSQL
 
+# Updated Requirements Document
+  [Requirements.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233788/Requirements.pdf)
 
 
 
