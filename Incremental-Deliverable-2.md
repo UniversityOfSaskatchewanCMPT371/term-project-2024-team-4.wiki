@@ -13,13 +13,14 @@
 * Backend: Express (NodeJS)
 * Database: PostgreSQL
 
-# Activity Log
-[Database_Design.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14215403/Database_Design.pdf)
+
 
 
 # Development Reports
 * **branch: feature/entities-CRUD-implementation** : [Developer-UnitTest-Automate-Results.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14216679/Developer-UnitTest-Automate-Results.json)    --- using this file input ---> 
 [Developer-UnitTest-For-CRUD-Backend-Inputs.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14216683/Developer-UnitTest-For-CRUD-Backend-Inputs.json)
+* Database Design Report: [Database_Design.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14215403/Database_Design.pdf)
+
 # Test Reports
 
 
@@ -27,7 +28,7 @@
 # Risk Plan
 [ID2 Risks Lists.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230518/ID2.Risks.Lists.pdf)
 
-# Contributions
+# Contributions and Activity Logs
 1. Jewel: 
 * Studied tech stack through theodinproject.com per recommendation by dev lead. 
 * Worked on implementing CRUDs for the database's entities [**branch: feature/entities-CRUD-implementation**] and unit tested as I go when finished an endpoint. I tested that it stores the request properly in the database, that it is updating, deleting and displaying the attributes, json correctly. I used postman and going to the localhost site directly to doublecheck the result of postman. ([Developer-UnitTest-Automate-Results.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230502/Developer-UnitTest-Automate-Results.json), [Developer-UnitTest-For-CRUD-Backend-Inputs.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230504/Developer-UnitTest-For-CRUD-Backend-Inputs.json)). 
@@ -42,13 +43,19 @@
 * (Meetings not included) [Activity Log-ID2-Adam_Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14231188/Activity.Log-ID2-Adam_Stanger.pdf)
 * For the future: Will learn more about testing programs; Will maintain and improve knowledge of entire tech stack through research/individual practice
 
-
+3. Nisarg:
+* Planed for ID2, assigned tasks to everyone.
+* Reviewed the whole process and kept an eye on everyone's work.
+* Scheduled a peer review and conducted it successfully.
+* Had a productive retrospective meeting with the team and discussed potential ways we could improve.
+* Activity Log - [ID2 - Activity Log - Nisarg - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233652/ID2.-.Activity.Log.-.Nisarg.-.Sheet1.pdf)
 
 
 
 
 
 # Future Deliverable Plan 
+[Plan for ID3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233619/Plan.for.ID3.pdf)
 
 # REPORT
 
