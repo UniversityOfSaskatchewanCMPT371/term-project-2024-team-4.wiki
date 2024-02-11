@@ -19,7 +19,11 @@
 # Development Reports
 * **branch: feature/entities-CRUD-implementation** : [Developer-UnitTest-Automate-Results.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14216679/Developer-UnitTest-Automate-Results.json)    --- using this file input ---> 
 [Developer-UnitTest-For-CRUD-Backend-Inputs.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14216683/Developer-UnitTest-For-CRUD-Backend-Inputs.json)
-* Database Design Report: [Database_Design.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14215403/Database_Design.pdf)
+* Database Design: [Database_Design.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14215403/Database_Design.pdf)
+* Database Diagram: [Database_diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233664/Database_diagram.pdf)
+* UML class Diagram: [UML_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233666/UML_class.pdf)
+
+
 
 # Test Reports
 
