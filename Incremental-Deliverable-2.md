@@ -37,7 +37,7 @@
 
 2. Adam:
 * Studied tech stack through theodinproject.com
-* Helped with changing functional react components to class based components and cleaning code [branch: feature/user-login-modal]
+* Helped with changing functional react components to class based components and cleaning code [branch: feature/user-login-modal; File: loginModal.jsx]
 * Updated risk list with Jewel [ID2 Risks Lists.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230518/ID2.Risks.Lists.pdf)
 * (Meetings not included) [Activity Log-ID2-Adam_Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14231188/Activity.Log-ID2-Adam_Stanger.pdf)
 * For the future: Will learn more about testing programs; Will maintain and improve knowledge of entire tech stack through research/individual practice
