@@ -38,31 +38,30 @@
 [ID2 Risks Lists.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230518/ID2.Risks.Lists.pdf)
 
 # Contributions and Activity Logs
-1. Jewel: 
+1. Jewel:
+[Jewel ID2 Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230527/Jewel.Activity.Log.Template.-.Sheet1.pdf)
 * Studied tech stack through theodinproject.com per recommendation by dev lead. 
 * Worked on implementing CRUDs for the database's entities [**branch: feature/entities-CRUD-implementation**] and unit tested as I go when finished an endpoint. I tested that it stores the request properly in the database, that it is updating, deleting and displaying the attributes, json correctly. I used postman and going to the localhost site directly to doublecheck the result of postman. ([Developer-UnitTest-Automate-Results.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230502/Developer-UnitTest-Automate-Results.json), [Developer-UnitTest-For-CRUD-Backend-Inputs.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230504/Developer-UnitTest-For-CRUD-Backend-Inputs.json)). 
 * Updated the Risk List from ID1 to ID2 with Adam. [ID2 Risks Lists.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230518/ID2.Risks.Lists.pdf)
-* (Meeting logs not included)[Jewel Activity Log Template - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230527/Jewel.Activity.Log.Template.-.Sheet1.pdf)
 * For the future, will start integrating/investing/studying how to work with vitest or jest for unit testing. 
 
 2. Adam:
+[Adam ID2 Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14231188/Activity.Log-ID2-Adam_Stanger.pdf)
 * Studied tech stack through theodinproject.com
 * Helped with changing functional react components to class based components and cleaning code [branch: feature/user-login-modal; File: loginModal.jsx]
 * Updated risk list with Jewel [ID2 Risks Lists.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230518/ID2.Risks.Lists.pdf)
-* (Meetings not included) [Activity Log-ID2-Adam_Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14231188/Activity.Log-ID2-Adam_Stanger.pdf)
 * For the future: Will learn more about testing programs; Will maintain and improve knowledge of entire tech stack through research/individual practice
 
 3. Nisarg:
-* Planed for ID2, assigned tasks to everyone.
+[Nisarg ID2 Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233652/ID2.-.Activity.Log.-.Nisarg.-.Sheet1.pdf)
+* Planned for ID2, assigned tasks to everyone.
 * Reviewed the whole process and kept an eye on everyone's work.
 * Scheduled a peer review and conducted it successfully.
 * Had a productive retrospective meeting with the team and discussed potential ways we could improve.
 * Made architecture and Use case diagrams for the project.
-* Activity Log - [ID2 - Activity Log - Nisarg - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233652/ID2.-.Activity.Log.-.Nisarg.-.Sheet1.pdf)
 
 4. Kelly:
-
-[KNeuda - CMPT-371 Activity Log - ID2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234017/KNeuda.-.CMPT-371.Activity.Log.-.ID2.pdf)
+[Kelly ID2 Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234017/KNeuda.-.CMPT-371.Activity.Log.-.ID2.pdf)
 * Studied tech stack through theodinproject.com
 * Worked on implementing the LoginModal user interface, and Sidebar for homepage
 * Worked with Adam with changing functional ReactJS components to class-based components and clean code
