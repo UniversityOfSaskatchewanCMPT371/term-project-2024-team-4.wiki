@@ -21,7 +21,10 @@
 [Developer-UnitTest-For-CRUD-Backend-Inputs.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14216683/Developer-UnitTest-For-CRUD-Backend-Inputs.json)
 * Database Design: [Database_Design.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14215403/Database_Design.pdf)
 * Database Diagram: [Database_diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233664/Database_diagram.pdf)
-* UML class Diagram: [UML_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233666/UML_class.pdf)
+* UML Class Diagram: [UML_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233666/UML_class.pdf)
+* Use case Diagram: [Use_case_Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233681/Use_case_Diagram.pdf)
+* Architecture Diagram: [Low level Architecture Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233688/Low.level.Architecture.Diagram.pdf)
+
 
 
 
@@ -52,6 +55,7 @@
 * Reviewed the whole process and kept an eye on everyone's work.
 * Scheduled a peer review and conducted it successfully.
 * Had a productive retrospective meeting with the team and discussed potential ways we could improve.
+* Made architecture and Use case diagrams for the project.
 * Activity Log - [ID2 - Activity Log - Nisarg - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233652/ID2.-.Activity.Log.-.Nisarg.-.Sheet1.pdf)
 
 
