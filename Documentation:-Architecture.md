@@ -10,6 +10,7 @@
 - **Endpoints**: A list of available API endpoints, their methods, and their functions.
 - **Authentication**: Details on how to authenticate with our API, including any required headers or tokens.
 - **Examples**: Practical examples of API requests and responses to demonstrate usage.
+
 [API Documentation v1.0.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234045/API.Documentation.v1.0.pdf)
 
 ## Codebase Structure
