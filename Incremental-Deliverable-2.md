@@ -60,6 +60,15 @@
 * Made architecture and Use case diagrams for the project.
 * Activity Log - [ID2 - Activity Log - Nisarg - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233652/ID2.-.Activity.Log.-.Nisarg.-.Sheet1.pdf)
 
+4. Kelly:
+[KNeuda - CMPT-371 Activity Log - ID2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234017/KNeuda.-.CMPT-371.Activity.Log.-.ID2.pdf)
+* Studied tech stack through theodinproject.com
+* Worked on implementing the LoginModal user interface, and Sidebar for homepage
+* Worked with Adam with changing functional ReactJS components to class-based components and clean code
+* Implemented unit tests for LoginModal and Sidebar using Vitest 
+[KNeuda - CMPT-371 Unit Testing - ID2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234021/KNeuda.-.CMPT-371.Unit.Testing.-.ID2.pdf)
+* Look into refactoring React Bootstrap components into MUI https://mui.com/material-ui/getting-started/usage/
+
 
 
 
