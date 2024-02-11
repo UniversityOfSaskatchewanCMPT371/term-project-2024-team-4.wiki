@@ -61,6 +61,7 @@
 * Activity Log - [ID2 - Activity Log - Nisarg - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233652/ID2.-.Activity.Log.-.Nisarg.-.Sheet1.pdf)
 
 4. Kelly:
+
 [KNeuda - CMPT-371 Activity Log - ID2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234017/KNeuda.-.CMPT-371.Activity.Log.-.ID2.pdf)
 * Studied tech stack through theodinproject.com
 * Worked on implementing the LoginModal user interface, and Sidebar for homepage
