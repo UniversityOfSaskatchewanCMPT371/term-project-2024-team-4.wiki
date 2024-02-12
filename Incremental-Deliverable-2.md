@@ -49,7 +49,8 @@
 
 2. Adam:
 * [Adam ID2 Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14231188/Activity.Log-ID2-Adam_Stanger.pdf)
-* Studied tech stack through theodinproject.com [Dashboard._.The.Odin.Project-1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234961/Dashboard._.The.Odin.Project-1.pdf)
+* Studied tech stack through theodinproject.com [Odin Project Dashboard - Adam Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234964/Odin.Project.Dashboard.-.Adam.Stanger.pdf)
+
 
 * Helped with changing functional react components to class based components and cleaning code [branch: feature/user-login-modal; File: loginModal.jsx]
 * Updated risk list with Jewel [ID2 Risks Lists.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230518/ID2.Risks.Lists.pdf)
