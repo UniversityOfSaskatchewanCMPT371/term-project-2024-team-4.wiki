@@ -135,6 +135,15 @@ Checklist -> [Multi-level logging CODE INSPECTION CHECKLIST -.pdf](https://githu
 Code review -> [Multi-level logging code review.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235458/Multi-level.logging.code.review.pdf)
 [CURD Tests.postman_collection.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235449/CURD.Tests.postman_collection.json)
 
+12. Jeffrey
+* implement smoke test for Jewel's CRUD code
+[Smoke Test for CRUD.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235412/Smoke.Test.for.CRUD.pdf)
+
+* check UML diagram 
+[diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235414/diagram.pdf)
+
+* Activity.log
+<img width="912" alt="Screenshot 2024-02-11 at 11 58 00 PM" src="https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/123599288/140ecdc1-015d-4704-b85e-6afb9bad59d2">
 
 # Future Deliverable Plan 
 [Plan for ID3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233619/Plan.for.ID3.pdf)
