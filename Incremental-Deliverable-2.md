@@ -69,7 +69,8 @@
 [KNeuda - CMPT-371 Unit Testing - ID2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234021/KNeuda.-.CMPT-371.Unit.Testing.-.ID2.pdf)
 * Look into refactoring React Bootstrap components into MUI https://mui.com/material-ui/getting-started/usage/
 
-
+5. Jorden:
+* 
 
 
 
