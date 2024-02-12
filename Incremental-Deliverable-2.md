@@ -88,6 +88,7 @@
 * [Utsav's Activity Log](https://docs.google.com/spreadsheets/d/1oYhVRbHx997As3HE7ZpOLOgcBrvDKU3eYu-z-NOGVdA/edit#gid=0)
 * worked on implementing Dockerfiles and docker-compose with other team members
 * Research on the playwright for testing and watch youtube [video](https://www.youtube.com/watch?v=EEjyLfp6DoQ)
+* reviewed and added new user case
 
 
 
