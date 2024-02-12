@@ -94,7 +94,10 @@
 8. Babz
 * [Babz' Activity Log - Google Sheets.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235095/Copy.of.Activity.Log.Template.-.Google.Sheets.pdf)
 
-* Worked on setting up the DB. Met several times with the Stakeholder and they had specific requirements that had it being redone several times. Got the requirements docs from them [requirements (2).md](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235147/requirements.2.md), then got feedback based on sending my interpretation. [EntityBreakdownFeedback (2).md](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235148/EntityBreakdownFeedback.2.md)
+* Worked on setting up the DB. Met several times with the Stakeholder and they had specific requirements that had it being redone several times. Got the requirements docs from them [requirements (2).md](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235147/requirements.2.md), then got feedback based on sending my interpretation. [EntityBreakdownFeedback (2).md](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235148/EntityBreakdownFeedback.2.md). 
+Screenshot of our email correspondence.
+<img width="800" alt="image" src="https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/42499166/ab636add-6978-49da-9763-943b330f2cff">
+
 
 
 
