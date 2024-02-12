@@ -89,6 +89,7 @@
 * worked on implementing Dockerfiles and docker-compose with other team members
 * Research on the playwright for testing and watch youtube [video](https://www.youtube.com/watch?v=EEjyLfp6DoQ)
 * reviewed and added new user case
+* conducted the [code review](https://docs.google.com/document/d/1NX4YrneEUKeDnxCMtvV9iJ8zBiafEYV-/edit) for one of the component 
 
 
 
