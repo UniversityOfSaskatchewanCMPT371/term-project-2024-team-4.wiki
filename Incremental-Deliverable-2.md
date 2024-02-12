@@ -91,6 +91,9 @@
 * reviewed and added new user case
 * conducted the [code review](https://docs.google.com/document/d/1NX4YrneEUKeDnxCMtvV9iJ8zBiafEYV-/edit) for one of the component 
 
+8. Babz
+*[Babz' Activity Log][Copy of Activity Log Template - Google Sheets.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235095/Copy.of.Activity.Log.Template.-.Google.Sheets.pdf)
+
 
 
 # Future Deliverable Plan 
