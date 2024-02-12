@@ -32,10 +32,24 @@ Frequently Asked Questions (FAQs) provide quick answers to common inquiries.
 ### Question 2: [Question]
 - **Answer**: [Answer]
 
-## Useful Docker Commands
+## Other Helpful Guides
+
+### Useful Docker Commands
 - `docker-compose build {--no-cache (does not reuse cache)} {service-name (builds specific service)}`: Builds the container
 - `docker-compose up {--build (builds before starting)} {-d (detach from container console)}`: Starts all containers
 - `docker-compose down`: Stops all containers
 - `docker-compose ps`: List all running containers and details
 - `docker-compose exec {service-name} bash`: Attach to a running container's bash terminal to interact with it
 - `docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1`: special script to find ip of containers' postgres service
+
+### Accessing PGAdmin 4 From the Container
+Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions to access database via PGAdmin4:
+1. Head to `http://localhost:5050`
+2. Enter credentials specified in `docker-compose.yaml`
+- At default it will be username: `admin@admin.com` and password: `root`
+3. Press "Connect Server" and enter a name for it (can be anything)
+4. Head to "Connection" tab and find the "Host name/address" through the terminal using this script:
+   ```docker
+   docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1
+5. Enter database, username, and password specified in `docker-compose.yaml`. Default is db: `postgres`, username: `postgres`, and password: `mypassword`
+6. Connect and should be able to access "my_database" with pre-generated schemas through Sequelize
