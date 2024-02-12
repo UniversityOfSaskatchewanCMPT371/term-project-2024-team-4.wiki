@@ -30,6 +30,7 @@
 
 # Test Reports
 -- Test reports can be found in the contributions section, which describes who did what, and the reports are linked to everyone's work. 
+[ID2_TestReport.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235422/ID2_TestReport.pdf)
 
 
 # Risk Plan
@@ -110,6 +111,14 @@ Screenshot of our email correspondence.
 * Worked on making GitHub Wiki pages for our developers and the stakeholder, as we will pass it on. [Getting Started](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Developers-Guide:-Getting-Started), [Architecture](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Documentation:-Architecture), [Tech Stack & Tools](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Documentation:-Tech-Stack-&-Tools), [FAQ & Troubleshooting](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/FAQ-&-Troubleshooting)
 * Created a [CI Pipeline Workflow Diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Documentation:-Architecture#cicd-pipeline)
 
+10. Danielle 
+[Danielle Activity Log.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235403/Danielle.Activity.Log.pdf)
+
+* Learned playwright using [Playwright Docs](https://playwright.dev/docs/writing-tests)
+* Created a mock installation test run of Playwright
+* Assessed and made revisions of test cases made by Dhruv and Utsav
+* Created test report for deliverable
+* Assisted in the review of Peer 
 
 
 
