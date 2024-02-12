@@ -118,7 +118,8 @@ Screenshot of our email correspondence.
 * Created a mock installation test run of Playwright
 * Assessed and made revisions of test cases made by Dhruv and Utsav
 * Created test report for deliverable
-* Assisted in the review of Peer 
+* Assisted in the Peer Review session of the Requirements Document
+* [Researched and mock trial of tagging](https://docs.github.com/en/rest/git/tags?apiVersion=2022-11-28)
 
 
 
