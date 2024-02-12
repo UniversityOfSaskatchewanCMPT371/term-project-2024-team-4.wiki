@@ -120,7 +120,7 @@ Screenshot of our email correspondence.
 * Created test report for deliverable
 * Assisted in the Peer Review session of the Requirements Document
 * [Researched and mock trial of tagging](https://docs.github.com/en/rest/git/tags?apiVersion=2022-11-28)
-
+*[Researched Vite Testing](https://vitejs.dev/guide/)
 
 
 # Future Deliverable Plan 
