@@ -16,8 +16,6 @@
 # Updated Requirements Document
   [Requirements.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233788/Requirements.pdf)
 
-
-
 # Development Reports
 * **branch: feature/entities-CRUD-implementation** : [Developer-UnitTest-Automate-Results.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14216679/Developer-UnitTest-Automate-Results.json)    --- using this file input ---> 
 [Developer-UnitTest-For-CRUD-Backend-Inputs.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14216683/Developer-UnitTest-For-CRUD-Backend-Inputs.json)
@@ -31,7 +29,7 @@
 
 
 # Test Reports
-
+-- Test reports can be found in the contributions section, which describes who did what, and the reports are linked to everyone's work. 
 
 
 # Risk Plan
