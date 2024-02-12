@@ -98,6 +98,11 @@
 Screenshot of our email correspondence.
 <img width="800" alt="image" src="https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/42499166/ab636add-6978-49da-9763-943b330f2cff">
 
+* Also had to spend time learning a bit of typescript since we had to switch to TYPEorm to provide the inheritance functionality the stakeholder wanted.
+
+* Made an initial DB diagram to explain how the entities in the DB were related to the dev group. 
+[DB_schema.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235158/DB_schema.pdf)
+
 
 
 
