@@ -129,3 +129,10 @@ Screenshot of our email correspondence.
 - The reports are attached here in this wiki itself for this deliverable. 
 
 [Available Reports for Incremental Deliverable 2](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/ID2_REPORTS)
+
+10. Jeffrey
+# 1. implement smoke test for Jewel's CRUD code
+[Smoke Test for CRUD.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235412/Smoke.Test.for.CRUD.pdf)
+
+# 2. check UML diagram 
+[diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235414/diagram.pdf)
