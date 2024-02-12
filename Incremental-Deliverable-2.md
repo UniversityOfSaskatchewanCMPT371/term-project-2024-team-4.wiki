@@ -76,12 +76,16 @@
 * Learned about the new chosen tech through [The Odin Project](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/dcab4df3-b516-4f20-94fe-51aeee0d7bc8)
 * Created the [Database](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233664/Database_diagram.pdf) and [Class](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233666/UML_class.pdf) diagrams based upon current understanding of the system's needs
 
-5. Brayden
+6. Brayden
 * [Brayden's Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234836/Brayden.s.Activity.Log.-.Sheet1.1.pdf)
 * Created the Report on the Peer review Meeting on the Formal Requirements doc - [Peer Review for Project Requirements](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234840/Peer.Review.for.Project.Requirements.pdf)
 * Created the Test Plan Document - [Formalized Test Plan](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234842/Formalized.Test.Plan.pdf)
 * Researched methods of how to test the dockerization of the project: https://earthly.dev/blog/github-actions-and-docker/ - https://docs.docker.com/language/nodejs/deploy/
 * Research some crash report tools - https://firebase.google.com/docs/crashlytics
+
+
+7.Utsav
+* [Utsav's Activity Log](https://docs.google.com/spreadsheets/d/1oYhVRbHx997As3HE7ZpOLOgcBrvDKU3eYu-z-NOGVdA/edit#gid=0)
 
 
 
