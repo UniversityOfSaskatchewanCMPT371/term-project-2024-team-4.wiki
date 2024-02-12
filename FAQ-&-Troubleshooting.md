@@ -1,4 +1,4 @@
-# Troubleshooting and FAQs
+# FAQs & Troubleshooting
 
 This section aims to address common issues and questions that arise during the use and development of this project. It's a resource for finding quick solutions and understanding more about the project.
 
