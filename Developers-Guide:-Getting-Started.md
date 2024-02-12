@@ -6,7 +6,6 @@
 - [Configuration](#configuration)
 - [Running the Application](#running-the-application)
 - [Running Tests](#running-tests)
-- [Getting Help](#getting-help)
 
 ## Prerequisites
 Before you begin, ensure you have the following software installed on your machine:
