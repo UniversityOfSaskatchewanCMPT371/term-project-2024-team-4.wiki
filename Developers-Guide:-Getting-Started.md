@@ -51,11 +51,11 @@ Follow these steps to get your development environment set up:
 2. Environment Configuration
 - Create a `.env` file in the backend root directory with the necessary environment variables
    ```makefile
-   DB_DIALECT=postgres (**must be postgres**)
-   DB_NAME=$database_name
-   DB_USER=$username
-   DB_PASS=$password
-   DB_HOST=localhost (**must be localhost**)
+   DB_DIALECT=postgres
+   DB_NAME=your_database_name
+   DB_USER=your_username
+   DB_PASS=your_username
+   DB_HOST=localhost
 
 ### Dockerized Configuration
 1. Useful Docker Commands
