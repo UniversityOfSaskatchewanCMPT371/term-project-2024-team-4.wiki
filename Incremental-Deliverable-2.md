@@ -107,7 +107,7 @@ Screenshot of our email correspondence.
 * [Johns' Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235252/JohnLecegues-ActivityLog.pdf)
 * Set up the CI Pipeline based on findings from 3 separate test repositories: [First Pipeline Test in Django](https://github.com/lecegues/github-actions-demo/actions), [Second Pipeline Test using Unit Tests & Express](https://github.com/lecegues/github-actions-demo-express/actions), and [Third Pipeline Test with Current Tech Stack](https://github.com/lecegues/github-actions-demo-vite/actions)
 * Peer Programming with Utsav and Dhruv to work on dockerizing the project (branch: feature/dockerize)
-* Worked on integrating multilevel logging in both frontend and backend (branch: feature/multilevel-logging)
+* Worked on integrating multilevel logging in both frontend and backend as well as setting up automated unit tests with Jest & Vitest (branch: feature/multilevel-logging)
 * Worked on making GitHub Wiki pages for our developers and the stakeholder, as we will pass it on. [Getting Started](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Developers-Guide:-Getting-Started), [Architecture](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Documentation:-Architecture), [Tech Stack & Tools](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Documentation:-Tech-Stack-&-Tools), [FAQ & Troubleshooting](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/FAQ-&-Troubleshooting)
 * Created a [CI Pipeline Workflow Diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Documentation:-Architecture#cicd-pipeline)
 
