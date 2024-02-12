@@ -150,3 +150,4 @@ Code review -> [Multi-level logging code review.pdf](https://github.com/Universi
 
 # 2. check UML diagram 
 [diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235414/diagram.pdf)
+<img width="912" alt="Screenshot 2024-02-11 at 11 58 00 PM" src="https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/123599288/140ecdc1-015d-4704-b85e-6afb9bad59d2">
