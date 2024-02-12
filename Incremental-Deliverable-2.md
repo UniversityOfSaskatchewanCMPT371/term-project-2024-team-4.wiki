@@ -70,7 +70,7 @@
 * Look into refactoring React Bootstrap components into MUI https://mui.com/material-ui/getting-started/usage/
 
 5. Jorden:
-* [Jorden ID2 Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234622/ID2.Activity.Log.-.Jorden.Whitenect.pdf) 
+* [Jorden ID2 Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234647/ID2.Activity.Log.-.Jorden.Whitenect.1.pdf)
 * Learned about the new chosen tech through [The Odin Project](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/dcab4df3-b516-4f20-94fe-51aeee0d7bc8)
 * Created the [Database](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233664/Database_diagram.pdf) and [Class](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14233666/UML_class.pdf) diagrams based upon current understanding of the system's needs
 
