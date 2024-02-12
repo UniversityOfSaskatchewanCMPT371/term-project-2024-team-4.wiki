@@ -58,7 +58,7 @@
 * Planned for ID2, assigned tasks to everyone. [Plan for ID3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235408/Plan.for.ID3.pdf)
 * Reviewed the whole process and kept an eye on everyone's work.
 * Scheduled a peer review and conducted it successfully. 
-* Had a productive retrospective meeting with the team and discussed potential ways we could improve. 
+* Had a productive retrospective meeting with the team and discussed potential ways we could improve. [ID1 Retrospective Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235435/ID1.Retrospective.Report.pdf)
 * Made architecture and Use case diagrams for the project. [Use_case_Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235413/Use_case_Diagram.pdf) [Low level Architecture Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235417/Low.level.Architecture.Diagram.pdf)
 
 
