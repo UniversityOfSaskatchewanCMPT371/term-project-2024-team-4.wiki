@@ -123,6 +123,17 @@ Screenshot of our email correspondence.
 * Assisted in the Peer Review session of the Requirements Document
 * [Researched and mock trial of tagging](https://docs.github.com/en/rest/git/tags?apiVersion=2022-11-28)
 *[Researched Vite Testing](https://vitejs.dev/guide/)
+11. Dhruv Chaudhari
+
+Activity Log -> [Activity-Log.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235446/Activity-Log.pdf)
+
+Code Review -> [CURD-API Code Review.p
+Code Testing [CURD API Tests.postman_test_run.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235450/CURD.API.Tests.postman_test_run.json)
+df](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235447/CURD-API.Code.Review.pdf)
+[API Tests-performance-report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235453/API.Tests-performance-report.pdf)
+Checklist -> [Multi-level logging CODE INSPECTION CHECKLIST -.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235455/Multi-level.logging.CODE.INSPECTION.CHECKLIST.-.pdf)
+Code review -> [Multi-level logging code review.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235458/Multi-level.logging.code.review.pdf)
+[CURD Tests.postman_collection.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14235449/CURD.Tests.postman_collection.json)
 
 
 # Future Deliverable Plan 
