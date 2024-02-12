@@ -40,7 +40,9 @@
 # Contributions and Activity Logs
 1. Jewel:
 * [Jewel ID2 Activity Log](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230527/Jewel.Activity.Log.Template.-.Sheet1.pdf)
-* Studied tech stack through theodinproject.com per recommendation by dev lead. 
+* Studied tech stack through theodinproject.com per recommendation by dev lead.  
+[Dashboard _ The Odin Project.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14234943/Dashboard._.The.Odin.Project.pdf)
+
 * Worked on implementing CRUDs for the database's entities [**branch: feature/entities-CRUD-implementation**] and unit tested as I go when finished an endpoint. I tested that it stores the request properly in the database, that it is updating, deleting and displaying the attributes, json correctly. I used postman and going to the localhost site directly to doublecheck the result of postman. ([Developer-UnitTest-Automate-Results.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230502/Developer-UnitTest-Automate-Results.json), [Developer-UnitTest-For-CRUD-Backend-Inputs.json](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230504/Developer-UnitTest-For-CRUD-Backend-Inputs.json)). 
 * Updated the Risk List from ID1 to ID2 with Adam. [ID2 Risks Lists.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14230518/ID2.Risks.Lists.pdf)
 * For the future, will start integrating/investing/studying how to work with vitest or jest for unit testing. 
