@@ -58,13 +58,13 @@ Follow these steps to get your development environment set up:
    DB_HOST=localhost
 
 ### Dockerized Configuration
-1. Useful Docker Commands
-- `docker-compose build`: rebuild the container upon relevant docker file changes
-- `docker-compose up`: starts the container
-- `docker-compose down`: stop the container
-- `docker-compose ps`: list running containers
-- `docker-compose exec <service-name> bash`: access the bash terminal to interact with the container
-- `docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1`: special script to find ip of containers' postgres service
+**Useful Docker Commands**
+- `docker-compose build {--no-cache (does not reuse cache)} {service-name (builds specific service)}`: Builds the container
+- `docker-compose up {--build (builds before starting)} {-d (detach from container console)}`: Starts all containers
+- `docker-compose down`: Stops all containers
+- `docker-compose exec {service-name} bash`: Attach to a running container's bash terminal to interact with it
+- `docker-compose ps`: List all running containers and details
+- [Docker Commands & Troubleshooting](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/FAQ-&-Troubleshooting#Useful-Docker-Commands)
 
 ## Running the Application
 
@@ -78,20 +78,26 @@ Follow these steps to get your development environment set up:
 ### Dockerized
 1. Use `docker-compose up` to start the docker container
 - Necessary images and dependencies will start downloading, then the container will start
-- During startup, you will see 4 colour-coded services that represent their logs
+- During startup, you will see 4 colour-coded services that represent their consoles (or you can check in Docker Desktop app)
 2. Once started, the backend will run on `http://localhost:3000`, and the frontend will run on `http://localhost:8080`
 
-#### Accessing Database using PGAdmin4 Service
-Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions to access database via PGAdmin4:
-1. Head to `http://localhost:5050`
-2. Enter credentials specified in `docker-compose.yaml`
-- At default it will be username: `admin@admin.com` and password: `root`
-3. Press "Connect Server" and enter a name for it (can be anything)
-4. Head to "Connection" tab and find the "Host name/address" through the terminal using this script:
-   ```docker
-   docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1
-5. Enter database, username, and password specified in `docker-compose.yaml`. Default is db: `postgres`, username: `postgres`, and password: `mypassword`
-6. Connect and should be able to access "my_database" with pre-generated schemas through Sequelize
+### Container Ports
+- **Frontend(Vite-React)**: http://localhost:8080
+- **Backend(Express)**: http://localhost:3000
+- **Database(PostgreSQL)**: N/A (Port 5432)
+- **RDMS(PGAdmin)**: http://localhost:5050
+
+- **[Guide to access PGAdmin4](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/FAQ-&-Troubleshooting#Accessing-PGAdmin-4-From-The-Container)**
 
 ## Running Tests
-- @TODO
+
+### Unit Tests
+For Backend, we are using **Jest** for automated unit tests. For Frontend, we are using **Vitest** for automated unit tests
+
+#### Frontend
+- If running **local**, go into the `backend` directory and use `npm run test`. It will run all automated unit tests in the backend
+- If running **dockerized**, go into the service container using `docker-compose exec backend bash` and use `npm run test`
+
+#### Backend
+- If running **local**, go into the `frontend` directory and use `npm run test`. It will run all automated unit tests in the frontend
+- If running **dockerized**, go into the service container using `docker-compose exec frontend bash` and use `npm run test`
