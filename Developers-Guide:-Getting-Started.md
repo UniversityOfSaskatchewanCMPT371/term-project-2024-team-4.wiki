@@ -71,7 +71,7 @@ Follow these steps to get your development environment set up:
 1. Run both backend and frontend on separate terminals
    ```bash
    cd backend && npm run devstart
-   cd ../frontend && npm start
+   cd ../frontend && npm run dev
 2. The backend will run on `http://localhost:3000`, and the frontend will run on `http://localhost:8080`
 
 ### Dockerized
