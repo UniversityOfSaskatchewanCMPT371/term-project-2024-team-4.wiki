@@ -59,7 +59,7 @@ Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions 
 #### VSCode
 1. Download the [ESLint Extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 2. Download the [Prettier Extension](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
-3. (Optional) Set to auto-format on save by pressing `CTRL + SHIFT + P` and going to `Open User Settings (JSON)` and adding these:
+3. Set to auto-format on save by pressing `CTRL + SHIFT + P` and going to `Open User Settings (JSON)` and adding these:
 ```
 "editor.formatOnSave": true,
 "editor.codeActionsOnSave": {
@@ -70,8 +70,9 @@ Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions 
 
 #### Using ESLint & Prettier
 - There are separate configurations in both frontend/ and backend/, so these steps should be done on both ends.
-1. `npm run lint` will show all linting errors in the directory
-2. `npm run lint:fix` will fix all linting errors in the directory
-3. `npm run format` will check code formatting using Prettier in the directory
-4. `npm run format:fix` will fix all code formatting errors using Prettier in the directory
+1. `npm run format` will check code formatting using Prettier in the directory
+2. `npm run format:fix` will fix all code formatting errors using Prettier in the directory
+3. `npm run lint` will show all linting errors in the directory
+4. `npm run lint:fix` will fix all linting errors in the directory
+
 
