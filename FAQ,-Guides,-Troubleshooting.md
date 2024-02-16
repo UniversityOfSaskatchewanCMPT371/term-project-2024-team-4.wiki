@@ -67,6 +67,7 @@ Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions 
 },
 "editor.defaultFormatter": "esbenp.prettier-vscode"
 ```
+4. Run `npm install` in both frontend and backend directories to make sure ESLint and Prettier packages are installed
 
 #### Using ESLint & Prettier
 - There are separate configurations in both frontend/ and backend/, so these steps should be done on both ends.
