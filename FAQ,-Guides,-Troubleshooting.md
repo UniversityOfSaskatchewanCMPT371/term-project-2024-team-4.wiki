@@ -53,3 +53,25 @@ Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions 
    docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1
 5. Enter database, username, and password specified in `docker-compose.yaml`. Default is db: `postgres`, username: `postgres`, and password: `mypassword`
 6. Connect and should be able to access "my_database" with pre-generated schemas
+
+### Setting up & Using ESLint/Prettier
+
+#### VSCode
+1. Download the [ESLint Extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+2. Download the [Prettier Extension](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+3. (Optional) Set to auto-format on save by pressing `CTRL + SHIFT + P` and going to `Open User Settings (JSON)` and adding these:
+```
+"editor.formatOnSave": true,
+"editor.codeActionsOnSave": {
+  "source.fixAll.eslint": "explicit"
+},
+"editor.defaultFormatter": "esbenp.prettier-vscode"
+```
+
+#### Using ESLint & Prettier
+- There are separate configurations in both frontend/ and backend/, so these steps should be done on both ends.
+1. `npm run lint` will show all linting errors in the directory
+2. `npm run lint:fix` will fix all linting errors in the directory
+3. `npm run format` will check code formatting using Prettier in the directory
+4. `npm run format:fix` will fix all code formatting errors using Prettier in the directory
+
