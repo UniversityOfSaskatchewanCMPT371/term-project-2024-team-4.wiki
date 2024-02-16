@@ -52,4 +52,4 @@ Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions 
    ```docker
    docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1
 5. Enter database, username, and password specified in `docker-compose.yaml`. Default is db: `postgres`, username: `postgres`, and password: `mypassword`
-6. Connect and should be able to access "my_database" with pre-generated schemas through Sequelize
+6. Connect and should be able to access "my_database" with pre-generated schemas
