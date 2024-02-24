@@ -5,11 +5,10 @@
 
 - [Installation](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Testing-Guide:-Getting-Started#installation)
 
-- [Generating Tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Testing-Guide:-Getting-Started#generating-tests)
-
 - [Running and Debugging Tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Testing-Guide:-Getting-Started#running-and-debugging-tests)
 
 ## Prerequisites
+
 Ensure that the following are installed:
 - [Please visit the prequisites from the Developer's Guide](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Developers-Guide:-Getting-Started#prerequisites)
 
@@ -30,30 +29,35 @@ git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-t
 npx playwright install --with-deps 
 ```
 
-## Generating Tests
-
 ## Running and Debugging Tests
 
 ### Running Tests
 
 Playwright
-- for local testing, cd into the testing folder and run ` npx playwright test ` to run all tests in testing folder
+- for local testing, cd into the testing folder and then one of the following options:
 
-### Debugging Tests
-
-headless
+Headless
 
 Playwright tests are ran by default in headless mode so using the default command
 ```bash
 npx playwright test
 ```
 
-headed
+Headed
+
+To see how playwright interacts with the website
+
 ```bash
 npx playwright test --headed
 ```
 
-ui
+
+### Debugging Tests
+
+UI
+
+To visually see each step of your test and its interaction with website
+
 ```bash
 npx playwright test --ui
 ```
