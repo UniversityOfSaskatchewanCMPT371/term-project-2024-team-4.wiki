@@ -24,9 +24,11 @@ Playwright
 ```bash 
 git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4.git
 ```
-2. Install
+2. Install dependencies
 
-```bash npx playwright install --with-deps ```
+```bash 
+npx playwright install --with-deps 
+```
 
 ## Generating Tests
 
@@ -42,10 +44,16 @@ Playwright
 headless
 
 Playwright tests are ran by default in headless mode so using the default command
-`npx playwright test`
+```bash
+npx playwright test
+```
 
 headed
-`npx playwright test --headed`
+```bash
+npx playwright test --headed
+```
 
 ui
-`npx playwright test --ui`
+```bash
+npx playwright test --ui
+```
