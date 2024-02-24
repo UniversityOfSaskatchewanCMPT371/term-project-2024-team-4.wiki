@@ -21,11 +21,18 @@ Playwright
 
 1. Clone repository
 
-`git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4.git`
+`
+
+git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4.git
+
+`
 
 2. Install
 
-`npm playwright install`
+`
+npx playwright install --with-deps
+
+`
 
 ## Generating Tests
 
@@ -34,7 +41,7 @@ Playwright
 ### Running Tests
 
 Playwright
-- for local testing, cd into the testing folder and run `npx playwright test` to run all tests in testing folder
+- for local testing, cd into the testing folder and run ` npx playwright test ` to run all tests in testing folder
 
 ### Debugging Tests
 
