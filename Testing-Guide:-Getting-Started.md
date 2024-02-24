@@ -23,10 +23,10 @@ Playwright
 
 ```bash 
 git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4.git
-
+```
 2. Install
 
-` npx playwright install --with-deps `
+```bash npx playwright install --with-deps ```
 
 ## Generating Tests
 
