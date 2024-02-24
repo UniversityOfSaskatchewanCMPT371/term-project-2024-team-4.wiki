@@ -21,7 +21,8 @@ Playwright
 
 1. Clone repository
 
-` git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4.git `
+```bash 
+git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4.git
 
 2. Install
 
