@@ -9,10 +9,10 @@
 
 - Running Tests
 
-Prerequisites
+## Prerequisites
 
-Installation
+## Installation
 
-Generating Tests
+## Generating Tests
 
-Running and Debugging Tests
+## Running and Debugging Tests
