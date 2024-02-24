@@ -21,18 +21,11 @@ Playwright
 
 1. Clone repository
 
-`
-
-git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4.git
-
-`
+` git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4.git `
 
 2. Install
 
-`
-npx playwright install --with-deps
-
-`
+` npx playwright install --with-deps `
 
 ## Generating Tests
 
