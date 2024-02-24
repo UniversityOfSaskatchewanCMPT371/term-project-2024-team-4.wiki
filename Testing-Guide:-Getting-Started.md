@@ -1,18 +1,50 @@
 
 ## Table of Contents
 
-- Prerequisites
+- [Prequisities](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Testing-Guide:-Getting-Started#prerequisites)
 
-- Installation
+- [Installation](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Testing-Guide:-Getting-Started#installation)
 
-- Generating Tests
+- [Generating Tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Testing-Guide:-Getting-Started#generating-tests)
 
-- Running Tests
+- [Running and Debugging Tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Testing-Guide:-Getting-Started#running-and-debugging-tests)
 
 ## Prerequisites
+Ensure that the following are installed:
+- [Please visit the prequisites from the Developer's Guide](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Developers-Guide:-Getting-Started#prerequisites)
 
 ## Installation
+
+### Local Installation
+
+Playwright
+
+1. Clone repository
+
+`git clone https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4.git`
+
+2. Install
+
+`npm playwright install`
 
 ## Generating Tests
 
 ## Running and Debugging Tests
+
+### Running Tests
+
+Playwright
+- for local testing, cd into the testing folder and run `npx playwright test` to run all tests in testing folder
+
+### Debugging Tests
+
+headless
+
+Playwright tests are ran by default in headless mode so using the default command
+`npx playwright test`
+
+headed
+`npx playwright test --headed`
+
+ui
+`npx playwright test --ui`
