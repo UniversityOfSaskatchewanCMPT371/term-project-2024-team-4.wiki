@@ -36,14 +36,14 @@ npx playwright install --with-deps
 Playwright
 - for local testing, cd into the testing folder and then one of the following options:
 
-Headless
+**Headless**
 
 Playwright tests are ran by default in headless mode so using the default command
 ```bash
 npx playwright test
 ```
 
-Headed
+**Headed**
 
 To see how playwright interacts with the website
 
@@ -54,7 +54,7 @@ npx playwright test --headed
 
 ### Debugging Tests
 
-UI
+**UI**
 
 To visually see each step of your test and its interaction with website
 
