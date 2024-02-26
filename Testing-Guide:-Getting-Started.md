@@ -33,6 +33,8 @@ npx playwright install --with-deps
 
 ### Running Tests
 
+For running tests in **Jest** and **Vitest**, please visit the [developer's guide for running tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Developers-Guide:-Getting-Started#running-tests)
+
 Playwright
 - for local testing, cd into the testing folder and then one of the following options:
 
@@ -51,7 +53,6 @@ To see how playwright interacts with the website
 npx playwright test --headed
 ```
 
-
 ### Debugging Tests
 
 **UI**
@@ -61,3 +62,4 @@ To visually see each step of your test and its interaction with website
 ```bash
 npx playwright test --ui
 ```
+
