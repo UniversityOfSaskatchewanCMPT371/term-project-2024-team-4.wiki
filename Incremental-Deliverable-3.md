@@ -34,7 +34,8 @@ Defect/Bug Report
 **Test Plan:** [ID3 - Test Plan - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470768/ID3.-.Test.Plan.-.Feature.2.pdf)
 
 
-**Feature Report**
+**Feature Report:** [ID3 - Testing Report - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470822/ID3.-.Testing.Report.-.Feature.2.pdf)
+
 
 **Defect/Bug Report**
 
