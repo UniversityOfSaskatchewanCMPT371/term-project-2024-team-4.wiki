@@ -61,7 +61,7 @@ Test Plan: [ID3-UserStory6-DataManagementPrepopulatedData-TestPlan.pdf](https://
 
 Feature Report: [ID3-UserStory6&CreateNewSite-TestReport.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470740/ID3.-.Testing.Report.pdf)
 
-Video if the pdf link did not work:  https: //drive.google.com/file/d/1TCjzJ43urNs8ysk9EZBeQtzc0DemqEe/view? usp=sharing
+Video if the pdf link did not work:  https://drive.google.com/file/d/1TCj-zJ43urNs8ysk9EZBeQtzc0DemqEe/view?usp=sharing
 
 Defect/Bug Report: [ID3-UserStory6-DataManagementPrepopulatedData-FutureConcernReports.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470742/ID3-UserStory6-DataManagementPrepopulatedData-FutureConcernReports.pdf)
 
