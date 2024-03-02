@@ -16,16 +16,6 @@
 
 # Development Reports
 
-**Development Plan**
-
-**Feature 1**
-
-**Feature 2**
-
-**Feature 3**
-
-**Feature 6**
-
 
 # Test Reports
 **Traceability Matrix**
@@ -61,7 +51,6 @@
 **Code Inspection:** [ID3 code review checklist - Adam Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470782/ID3.code.review.checklist.-.Adam.Stanger.pdf)
 
 **Test Plan:** [Test Plan for ID3 - Adam Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470783/Test.Plan.for.ID3.-.Adam.Stanger.pdf)
-
 
 **Feature Report**
 [ID3 - Testing Report - Feature 3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470799/ID3.-.Testing.Report.-.Feature.3.pdf)
