@@ -11,11 +11,11 @@
 * Triage Team: Funmise Adebowale, Dhruv Prakashbhai Chaudhari, Jorden Whitenect
 
 # Test Reports
-Traceability Table
+**Traceability Matrix**
 
-Test Plan  (overview)
+**Test Plan  (overview)**
 
-Test Report (overview)
+**Test Report (overview)**
 
 ## Feature 1: User Story 1 - Admin Login
 Code Inspection
