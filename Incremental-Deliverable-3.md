@@ -34,17 +34,19 @@
 **Defect/Bug Report:**
 
 ## Feature 2: User Story 2 - Adding and modifying projectile point data in the catalog
+**Feature Developers:** Jeffrey and Utsav
+**Assigned Testers:** Jorden and Kelly
 
-**Code Inspection:** [CODE INSPECTION CHECKLIST features 2 & 6 backend.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470767/CODE.INSPECTION.CHECKLIST.features.2.6.backend.pdf)
-
-
-**Test Plan:** [ID3 - Test Plan - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470768/ID3.-.Test.Plan.-.Feature.2.pdf)
-
-
-**Feature Report:** [ID3 - Testing Report - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470822/ID3.-.Testing.Report.-.Feature.2.pdf)
+**Code Inspection:** [Code Inspection Checklist - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470767/CODE.INSPECTION.CHECKLIST.features.2.6.backend.pdf)
 
 
-**Defect/Bug Report:** [ID3 - Test Report - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470982/ID3.-.Test.Report.-.Feature.2.pdf)
+**Test Plan:** [Test Plan - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470768/ID3.-.Test.Plan.-.Feature.2.pdf)
+
+
+**Feature Report:** [Test Report - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470822/ID3.-.Testing.Report.-.Feature.2.pdf)
+
+
+**Defect/Bug Report:** [Defect/Bug Report - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470982/ID3.-.Test.Report.-.Feature.2.pdf)
 
 
 ## Feature 3: User Story 3 - Aggregated Statistics Generator
