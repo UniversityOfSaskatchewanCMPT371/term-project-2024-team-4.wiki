@@ -46,8 +46,10 @@ Defect/Bug Report
 
 
 **Feature Report**
+[ID3 - Testing Report - Feature 3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470799/ID3.-.Testing.Report.-.Feature.3.pdf)
 
 **Defect/Bug Report**
+[ID3 concern report - Adam Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470801/ID3.concern.report.-.Adam.Stanger.pdf)
 
 ## Feature 6: User Story 6 - Data management for Pre-populated data
 **Assigned Dev to Implement this User Story:** Jeffrey
