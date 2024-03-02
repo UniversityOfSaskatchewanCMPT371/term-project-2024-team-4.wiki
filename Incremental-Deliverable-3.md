@@ -20,7 +20,7 @@
 ## Feature 1: User Story 1 - Admin Login
 **Code Inspection**
 
-**Test Plan **
+**Test Plan**
 
 **Feature Report**
 
