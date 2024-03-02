@@ -10,6 +10,10 @@
 * Build Master: John Lecegues, Danielle Powell (shadow)
 * Triage Team: Funmise Adebowale, Dhruv Prakashbhai Chaudhari, Jorden Whitenect
 
+# Updated CI Pipeline
+
+# Diagrams
+
 # Development Reports
 
 **Development Plan**
