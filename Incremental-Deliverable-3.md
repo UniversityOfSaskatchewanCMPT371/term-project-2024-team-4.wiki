@@ -44,6 +44,8 @@ Code Inspection
 [ID3 code review checklist - Adam Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470782/ID3.code.review.checklist.-.Adam.Stanger.pdf)
 
 Test Plan 
+[Test Plan for ID3 - Adam Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470783/Test.Plan.for.ID3.-.Adam.Stanger.pdf)
+
 
 Feature Report
 
