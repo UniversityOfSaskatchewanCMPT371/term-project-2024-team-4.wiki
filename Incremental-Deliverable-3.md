@@ -18,13 +18,13 @@
 **Test Report (overview)**
 
 ## Feature 1: User Story 1 - Admin Login
-Code Inspection
+**Code Inspection**
 
-Test Plan 
+**Test Plan **
 
-Feature Report
+**Feature Report**
 
-Defect/Bug Report
+**Defect/Bug Report**
 
 ## Feature 2: User Story 2 - Adding and modifying projectile point data in the catalog
 
