@@ -32,7 +32,7 @@ Defect/Bug Report
 **Code Inspection:** [CODE INSPECTION CHECKLIST features 2 & 6 backend.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470767/CODE.INSPECTION.CHECKLIST.features.2.6.backend.pdf)
 
 
-**Test Plan:**[ID3 - Test Plan - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470768/ID3.-.Test.Plan.-.Feature.2.pdf)
+**Test Plan:** [ID3 - Test Plan - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470768/ID3.-.Test.Plan.-.Feature.2.pdf)
 
 
 **Feature Report**
@@ -40,10 +40,13 @@ Defect/Bug Report
 **Defect/Bug Report**
 
 ## Feature 3
+
 **Code Inspection**
+
 [ID3 code review checklist - Adam Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470782/ID3.code.review.checklist.-.Adam.Stanger.pdf)
 
-**Test Plan **
+**Test Plan**
+
 [Test Plan for ID3 - Adam Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470783/Test.Plan.for.ID3.-.Adam.Stanger.pdf)
 
 
@@ -56,17 +59,27 @@ Defect/Bug Report
 
 **Assigned Buddy/Tester for this User Story:** Jewel and Jorden
 
-**Code Inspections:** [ID3-Frontend-SrcFilesByJeffrey-CodeInspectionsChecklists.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470734/ID3-Frontend-SrcFilesByJeffrey-CodeInspectionsChecklists.pdf)
+**Code Inspections:** 
+
+[ID3-Frontend-SrcFilesByJeffrey-CodeInspectionsChecklists.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470734/ID3-Frontend-SrcFilesByJeffrey-CodeInspectionsChecklists.pdf)
 
 
-**Test Plan:** [ID3-UserStory6-DataManagementPrepopulatedData-TestPlan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470736/ID3-UserStory6-DataManagementPrepopulatedData-TestPlan.pdf)
+**Test Plan:** 
+
+[ID3-UserStory6-DataManagementPrepopulatedData-TestPlan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470736/ID3-UserStory6-DataManagementPrepopulatedData-TestPlan.pdf)
 
 
-**Feature Report:** [ID3-UserStory6&CreateNewSite-TestReport.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470740/ID3.-.Testing.Report.pdf)
+**Feature Report:**
 
-**Video if the pdf link did not work:**  https://drive.google.com/file/d/1TCj-zJ43urNs8ysk9EZBeQtzc0DemqEe/view?usp=sharing
+[ID3-UserStory6&CreateNewSite-TestReport.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470740/ID3.-.Testing.Report.pdf)
 
-**Defect/Bug Report:** [ID3-UserStory6-DataManagementPrepopulatedData-FutureConcernReports.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470742/ID3-UserStory6-DataManagementPrepopulatedData-FutureConcernReports.pdf)
+**Video if the pdf link did not work:**  
+
+https://drive.google.com/file/d/1TCj-zJ43urNs8ysk9EZBeQtzc0DemqEe/view?usp=sharing
+
+**Defect/Bug Report:** 
+
+[ID3-UserStory6-DataManagementPrepopulatedData-FutureConcernReports.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470742/ID3-UserStory6-DataManagementPrepopulatedData-FutureConcernReports.pdf)
 
 
 
