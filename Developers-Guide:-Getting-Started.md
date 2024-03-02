@@ -86,7 +86,7 @@ Follow these steps to get your development environment set up:
 - **Database(PostgreSQL)**: N/A (Port 5432)
 - **RDMS(PGAdmin)**: http://localhost:5050
 
-- **[Guide to access PGAdmin4](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/FAQ-&-Troubleshooting#Accessing-PGAdmin-4-From-The-Container)**
+- **[Guide to access PGAdmin4](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/FAQ,-Guides,-Troubleshooting#accessing-pgadmin-4-from-the-container)**
 
 ## Running Tests
 
