@@ -33,7 +33,7 @@ npx playwright install --with-deps
 
 ### Running Tests
 
-For running tests in **Jest** and **Vitest**, please visit the [developer's guide for running tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Developers-Guide:-Getting-Started#running-tests)
+For running unit tests in **Jest** and **Vitest**, please visit the [developer's guide for running tests](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Developers-Guide:-Getting-Started#running-tests)
 
 Playwright
 - for local testing, cd into the testing folder and then one of the following options:
