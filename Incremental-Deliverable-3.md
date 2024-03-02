@@ -17,7 +17,7 @@ Test Plan  (overview)
 
 Test Report (overview)
 
-## Feature 1
+## Feature 1: User Story 1 - Admin Login
 Code Inspection
 
 Test Plan 
@@ -26,7 +26,7 @@ Feature Report
 
 Defect/Bug Report
 
-## Feature 2: Adding and modifying projectile point data in the catalog
+## Feature 2: User Story 2 - Adding and modifying projectile point data in the catalog
 
 **Code Inspection:** [CODE INSPECTION CHECKLIST features 2 & 6 backend.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470767/CODE.INSPECTION.CHECKLIST.features.2.6.backend.pdf)
 
@@ -38,7 +38,7 @@ Defect/Bug Report
 
 **Defect/Bug Report**
 
-## Feature 3
+## Feature 3: User Story 3 - Aggregated Statistics Generator
 
 **Code Inspection:** [ID3 code review checklist - Adam Stanger.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470782/ID3.code.review.checklist.-.Adam.Stanger.pdf)
 
