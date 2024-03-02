@@ -28,10 +28,12 @@ Feature Report
 
 Defect/Bug Report
 
-## Feature 2
-Code Inspection
+## Feature 2: Adding and modifying projectile point data in the catalog
+Code Inspection: [CODE INSPECTION CHECKLIST features 2 & 6 backend.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470767/CODE.INSPECTION.CHECKLIST.features.2.6.backend.pdf)
 
-Test Plan 
+
+Test Plan: [ID3 - Test Plan - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470768/ID3.-.Test.Plan.-.Feature.2.pdf)
+
 
 Feature Report
 
