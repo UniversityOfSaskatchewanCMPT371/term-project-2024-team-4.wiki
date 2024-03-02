@@ -47,7 +47,7 @@ Feature Report
 Defect/Bug Report
 
 ## Feature 6: User Story 6 - Data management for Pre-populated data
-**Assigned Dev to Impelent this User Story:** Jeffrey
+**Assigned Dev to Implement this User Story:** Jeffrey
 
 **Assigned Buddy/Tester for this User Story:** Jewel and Jorden
 
@@ -57,7 +57,7 @@ Code Inspections: [ID3-Frontend-SrcFilesByJeffrey-CodeInspectionsChecklists.pdf]
 Test Plan: [ID3-UserStory6-DataManagementPrepopulatedData-TestPlan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470736/ID3-UserStory6-DataManagementPrepopulatedData-TestPlan.pdf)
 
 
-Feature Report: [ID3 - Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470740/ID3.-.Testing.Report.pdf)
+Feature Report: [ID3-UserStory6&CreateNewSite-TestReport.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470740/ID3.-.Testing.Report.pdf)
 
 Defect/Bug Report: [ID3-UserStory6-DataManagementPrepopulatedData-FutureConcernReports.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470742/ID3-UserStory6-DataManagementPrepopulatedData-FutureConcernReports.pdf)
 
