@@ -34,8 +34,11 @@ We didn't had many meeting for this ID.
 **Test Report (overview)**
 
 ## Feature 1: User Story 1 - Admin Login
+
 **Feature Developers:** Dhruv & Kelly
+
 **Assigned Tester**: John
+
 **Code Inspection**: [ID3 Feature1 - Code Inspection Checklist - Code Inspection.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474833/ID3.Feature1.-.Code.Inspection.Checklist.-.Code.Inspection.pdf)
 
 
