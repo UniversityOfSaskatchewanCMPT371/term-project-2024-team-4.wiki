@@ -33,7 +33,7 @@
 ## Feature 2: User Story 2 - Adding and modifying projectile point data in the catalog
 **Feature Developers:** Jeffrey and Utsav
 
-**Assigned Testers:** Jorden and Kelly
+**Assigned Testers:** Kelly and Jorden
 
 **Code Inspection:** [Code Inspection Checklist - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470767/CODE.INSPECTION.CHECKLIST.features.2.6.backend.pdf)
 
