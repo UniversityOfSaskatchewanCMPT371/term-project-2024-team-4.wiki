@@ -27,7 +27,9 @@ We didn't had many meeting for this ID.
 # **Risk Report**
 
 # Test  and Development Reports
-**Traceability Matrix**
+**Traceability Matrix: **  
+[ID3 - Traceability Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474965/ID3.-.Traceability.Matrix.pdf)
+
 
 **Test Plan  (overview)**
 
