@@ -13,6 +13,7 @@
 # Updated CI Pipeline
 
 # Diagrams
+[Updated Class Diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/a4dfa158-4ec3-4cb0-9f2e-a031560b1bed)
 
 # Test  and Development Reports
 **Traceability Matrix**
