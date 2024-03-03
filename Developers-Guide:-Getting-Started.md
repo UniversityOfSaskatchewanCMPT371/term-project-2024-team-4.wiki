@@ -100,3 +100,6 @@ For Backend, we are using **Jest** for automated unit tests. For Frontend, we ar
 #### Backend
 - If running **local**, go into the `frontend` directory and use `npm run test`. It will run all automated unit tests in the frontend
 - If running **dockerized**, go into the service container using `docker-compose exec frontend bash` and use `npm run test`
+
+## Feature branch documentation
+For documenting your work done in the sprint please fill out this form [Feature report template](https://docs.google.com/document/d/1eTof6n0KgN3WKTMJykOLiqn-jHQs6TBB3e6pq86MBII/edit?usp=sharing)
