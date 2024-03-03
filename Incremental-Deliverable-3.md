@@ -98,5 +98,15 @@ We didn't had many meeting for this ID.
 - Link (for better view): (https://docs.google.com/spreadsheets/d/1Xh9F_wuMkf3rXeD_KD9waBvly8c1IzPqVdlmIc6k3QU/edit?usp=sharing)
 - PDF: [Retrospective Form ID2 - Form responses 1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474691/Retrospective.Form.ID2.-.Form.responses.1.pdf)
 
+# Future Plan for ID4
+- Continue the development of the unfinished features from ID3.
+- Improve security and make necessary changes according to the reviews conducted. 
+- Based on the retrospective responses, have a meeting to discuss better management and process improvement. 
+- Export functionality
+  - Get started on it, if completed with the unfinished features. 
+- Testing
+  - Test the security of login.
+  - System testing after all pull requests have been solved.
+- Update the risk document.
 
 
