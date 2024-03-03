@@ -24,7 +24,9 @@ We didn't had many meeting for this ID.
 1. [Formal Inspection_Sidebar.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474653/Formal.Inspection_Sidebar.pdf)
 2. [Formal Inspection - Peer Review 3_ feature_login_backend.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474655/Formal.Inspection.-.Peer.Review.3_.feature_login_backend.pdf)
 
-# **Risk Report**:  [Risk Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14475099/Risk.Report.pdf)
+# **Risk Report**:  
+
+[Risk Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14475099/Risk.Report.pdf)
 
 # Test  and Development Reports
 **Traceability Matrix:** [ID3 - Traceability Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474965/ID3.-.Traceability.Matrix.pdf)
