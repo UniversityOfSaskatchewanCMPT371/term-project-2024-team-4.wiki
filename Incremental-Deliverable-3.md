@@ -46,9 +46,6 @@ We didn't had many meeting for this ID.
 
 **Feature Report:** [Feature Report for Development Branch - ID3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474763/Feature.Report.for.Development.Branch.-.ID3.pdf)
 
-
-**Defect/Bug Report:**
-
 ## Feature 2: User Story 2 - Adding and modifying projectile point data in the catalog
 **Feature Developers:** Jeffrey and Utsav
 
