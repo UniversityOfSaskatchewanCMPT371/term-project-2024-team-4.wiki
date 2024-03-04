@@ -101,6 +101,10 @@ We didn't had many meeting for this ID.
 
 **Test Plan:** [ID3-UserStory6-DataManagementPrepopulatedData-TestPlan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470736/ID3-UserStory6-DataManagementPrepopulatedData-TestPlan.pdf)
 
+**Development Report**
+
+[frontend-catalogue.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14475178/frontend-catalogue.pdf)
+
 
 **Feature Report:**[ID3-UserStory6&CreateNewSite-TestReport.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470740/ID3.-.Testing.Report.pdf)
 
