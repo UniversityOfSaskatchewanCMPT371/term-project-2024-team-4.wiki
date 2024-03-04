@@ -35,7 +35,8 @@ We didn't had many meeting for this ID.
 **Test Plan  (overview):** [ID3 - Test Plan - Overview.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14475045/ID3.-.Test.Plan.-.Overview.pdf)
 
 
-**Test Report (overview)**
+**Test Report (overview):** [ID3- Test Report - Overview.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14475218/ID3-.Test.Report.-.Overview.pdf)
+
 
 ## Feature 1: User Story 1 - Admin Login
 
