@@ -29,7 +29,7 @@ We didn't had many meeting for this ID.
 # Activity Log
 - Activity Log Report based on everyone's logs: [Log_Activity_Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14476273/Log_Activity_Report.pdf)
 - Activity Logs PDF: [Activity-Logs-ID3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14476464/Activity-Logs-ID3.pdf)
-- Link to our excel sheet: [https://usaskca1-my.sharepoint.com/:x:/g/personal/dbj592_usask_ca/EWKCisPL71JAkZHBl4MTrVsBDwVOaB_g4JlLjMEK2yJSTg?e=CqmAX6]
+- Link to our excel sheet: https://usaskca1-my.sharepoint.com/:x:/g/personal/dbj592_usask_ca/EWKCisPL71JAkZHBl4MTrVsBUuigog3fXw3samYanOMObg?e=nuExz1
 
 
 # Test  and Development Reports
