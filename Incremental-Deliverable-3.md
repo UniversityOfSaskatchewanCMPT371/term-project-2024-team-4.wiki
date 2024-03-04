@@ -15,8 +15,6 @@ We didn't had many meeting for this ID.
 [Meeting Logs for ID3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474657/Meeting.Logs.for.ID3.pdf)
 
 
-# Updated CI Pipeline
-
 # Diagrams
 [Updated Class Diagram](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/a4dfa158-4ec3-4cb0-9f2e-a031560b1bed)
 
