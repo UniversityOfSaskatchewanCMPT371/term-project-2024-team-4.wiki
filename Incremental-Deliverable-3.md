@@ -65,7 +65,7 @@ We didn't had many meeting for this ID.
 **Test Plan:** [Test Plan - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470768/ID3.-.Test.Plan.-.Feature.2.pdf)
 
 
-**Feature Report:** [Test Report - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470822/ID3.-.Testing.Report.-.Feature.2.pdf) [Festure Report by Utsav - Feature 2](https://docs.google.com/document/d/1osi6UN18POOdKgp-XTZZxAnWotdAKZpimJgeIwtedqA/edit)
+**Feature Report:** [Test Report - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470822/ID3.-.Testing.Report.-.Feature.2.pdf) [Feature Report by Utsav - Feature 2](https://docs.google.com/document/d/1osi6UN18POOdKgp-XTZZxAnWotdAKZpimJgeIwtedqA/edit)
 
 
 **Defect/Bug Report:** [Defect/Bug Report - Feature 2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14470982/ID3.-.Test.Report.-.Feature.2.pdf)
