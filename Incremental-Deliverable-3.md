@@ -57,7 +57,7 @@ We didn't had many meeting for this ID.
 
 **Code Inspection:** [Code Inspection Checklist - Features 2 & 6.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14475023/CMPT.371.ID3.-.TEAM.4.CODE.INSPECTION.CHECKLIST.features.2.6.backend.pdf)
 
-** Development Report **
+**Development Report**
 [frontend-catalogue.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14475132/frontend-catalogue.pdf)
 
 
