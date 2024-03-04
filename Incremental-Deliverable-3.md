@@ -40,7 +40,7 @@ We didn't had many meeting for this ID.
 
 ## Feature 1: User Story 1 - Admin Login
 
-**Feature Developers:** Dhruv & Kelly
+**Feature Developers:** Dhruv
 
 **Assigned Tester**: John
 
