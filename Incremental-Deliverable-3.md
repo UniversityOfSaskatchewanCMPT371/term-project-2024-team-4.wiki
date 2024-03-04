@@ -76,6 +76,7 @@ We didn't had many meeting for this ID.
 
 
 **Demo**
+(https://usask.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=46182dc6-238a-46a2-b258-b129005c1f64)
 
 
 ## Feature 3: User Story 3 - Aggregated Statistics Generator
