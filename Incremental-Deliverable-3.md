@@ -52,6 +52,9 @@ We didn't had many meeting for this ID.
 
 **Test Plan:** [ID3 - Test Plan - Feature 1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474848/ID3.-.Test.Plan.-.Feature.1.pdf)
 
+**Test Report: ** [Feature-1-test-report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14503140/feature-1-report.pdf)
+
+
 
 **Feature Report:**  [Feature Report for Development Branch - ID3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14474763/Feature.Report.for.Development.Branch.-.ID3.pdf)
 
