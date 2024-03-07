@@ -104,9 +104,12 @@ For Backend, we are using **Jest** for automated unit tests. For Frontend, we ar
 ### End-to-End (Playwright), Smoke Tests, System Tests, Load Tests, Performance Tests
 These tests test the system **as a whole**, so they are located in a different `/testing` folder.
 
+For more information, go to the [Playwright Guide](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Guides#setup-guides)
+
 #### Smoke Tests
 - If running **local**, go into the `testing` directory and the `smoke-test` directory and run `npx playwright test`. It will run all smoke tests
-- @TODO Docker
+
+#### @TODO Docker
 
 ## Feature branch documentation
 For documenting your work done in the sprint please fill out this form [Feature report template](https://docs.google.com/document/d/1eTof6n0KgN3WKTMJykOLiqn-jHQs6TBB3e6pq86MBII/edit?usp=sharing)
