@@ -55,12 +55,36 @@ npx playwright test --debug
 Guides relating to Docker, Docker containers, etc.
 
 ### Useful Docker Commands
-- `docker-compose build {--no-cache (does not reuse cache)} {service-name (builds specific service)}`: Builds the container
-- `docker-compose up {--build (builds before starting)} {-d (detach from container console)}`: Starts all containers
-- `docker-compose down`: Stops all containers
-- `docker-compose ps`: List all running containers and details
-- `docker-compose exec {service-name} bash`: Attach to a running container's bash terminal to interact with it
-- `docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1`: special script to find ip of containers' postgres service
+
+To build the container
+```
+docker-compose build {--no-cache (does not reuse cache)} {service-name (builds specific service)}
+```
+
+To start all containers
+```
+docker-compose up {--build (builds before starting)} {-d (detach from container console)}
+```
+
+To stop all containers
+```
+docker-compose down
+```
+
+To list all running containers and their details
+```
+docker-compose ps
+```
+
+To attach a running container's bash terminal to interact with it via bash terminal
+```
+docker-compose exec {service-name} bash
+```
+
+Special script to find the ip of the containers' postgres serivce
+```
+docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1
+```
 
 ### Accessing PGAdmin 4 From the Container
 Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions to access database via PGAdmin4:
