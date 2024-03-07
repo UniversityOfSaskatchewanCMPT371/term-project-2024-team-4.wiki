@@ -101,5 +101,12 @@ For Backend, we are using **Jest** for automated unit tests. For Frontend, we ar
 - If running **local**, go into the `frontend` directory and use `npm run test`. It will run all automated unit tests in the frontend
 - If running **dockerized**, go into the service container using `docker-compose exec frontend bash` and use `npm run test`
 
+### End-to-End (Playwright), Smoke Tests, System Tests, Load Tests, Performance Tests
+These tests test the system **as a whole**, so they are located in a different `/testing` folder.
+
+#### Smoke Tests
+- If running **local**, go into the `testing` directory and the `smoke-test` directory and run `npx playwright test`. It will run all smoke tests
+- @TODO Docker
+
 ## Feature branch documentation
 For documenting your work done in the sprint please fill out this form [Feature report template](https://docs.google.com/document/d/1eTof6n0KgN3WKTMJykOLiqn-jHQs6TBB3e6pq86MBII/edit?usp=sharing)
