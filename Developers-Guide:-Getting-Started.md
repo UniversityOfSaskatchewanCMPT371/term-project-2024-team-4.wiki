@@ -111,5 +111,11 @@ For more information, go to the [Playwright Guide](https://github.com/University
 
 #### @TODO Docker
 
+## Contribution
+
+### Making Proper Issues
+
+### Contributing to Issues
+
 ## Feature branch documentation
 For documenting your work done in the sprint please fill out this form [Feature report template](https://docs.google.com/document/d/1eTof6n0KgN3WKTMJykOLiqn-jHQs6TBB3e6pq86MBII/edit?usp=sharing)
