@@ -27,6 +27,30 @@ Guides relating to setting up the project, environment, etc.
 3. `npm run lint` will show all linting errors in the directory
 4. `npm run lint:fix` will fix all linting errors in the directory
 
+### Setting up & Using Playwright
+
+#### Setting up Playwright
+1. `cd` into the `/testing` directory
+2. Run `npm install` then `npx playwright install`; this will install the Playwright browsers and dependencies
+
+#### Using Playwright: Scripts
+1. First, `cd` into the folder you want to run tests from (e.g. `smoke-test`)
+
+To run the tests normally:
+```bash
+npx playwright test 
+```
+
+To run the tests with an interactive UI Window
+```bash
+npx playwright test --ui
+```
+
+To run the debugger and step through the testing phases
+```bash
+npx playwright test --debug
+```
+
 ## Docker Guides
 Guides relating to Docker, Docker containers, etc.
 
