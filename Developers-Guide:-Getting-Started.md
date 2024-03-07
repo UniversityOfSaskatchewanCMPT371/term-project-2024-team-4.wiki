@@ -90,19 +90,26 @@ Follow these steps to get your development environment set up:
 
 ## Running Tests
 
-### Unit Tests
-For Backend, we are using **Jest** for automated unit tests. For Frontend, we are using **Vitest** for automated unit tests
+### Unit Tests & Integration Tests
+For Backend, we are using **Jest/Supertest** for automated unit/integration tests. For Frontend, we are using **Vitest** for automated unit/integration tests.
+- Unit tests **must** end with ".unit.test"
+- Integration tests **must** end with ".integ.test"
 
 #### Frontend
-- If running **local**, go into the `backend` directory and use `npm run test`. It will run all automated unit tests in the backend
-- If running **dockerized**, go into the service container using `docker-compose exec backend bash` and use `npm run test`
+- If running **local**, `cd` into the `backend` directory.
+- If running **dockerized**, go into the service container using `docker-compose exec backend bash`.
 
 #### Backend
-- If running **local**, go into the `frontend` directory and use `npm run test`. It will run all automated unit tests in the frontend
-- If running **dockerized**, go into the service container using `docker-compose exec frontend bash` and use `npm run test`
+- If running **local**, `cd` into the `frontend` directory.
+- If running **dockerized**, go into the service container using `docker-compose exec frontend bash`
+
+#### Testing Scripts
+- `npm run test`: Will run all tests with ending file name: "test.js"
+- `npm run unit-test`: Will run all unit tests with ending file name: ".unit.test"
+- `npm run integ-test`: Will run all integration tests with ending file name: ".integ.test"
 
 ### End-to-End (Playwright), Smoke Tests, System Tests, Load Tests, Performance Tests
-These tests test the system **as a whole**, so they are located in a different `/testing` folder.
+These tests test the system **as a whole**, so they are located in the `/testing` folder.
 
 For more information, go to the [Playwright Guide](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Guides#setup-guides)
 
