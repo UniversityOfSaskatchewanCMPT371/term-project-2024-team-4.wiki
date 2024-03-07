@@ -111,7 +111,7 @@ For Backend, we are using **Jest/Supertest** for automated unit/integration test
 ### End-to-End (Playwright), Smoke Tests, System Tests, Load Tests, Performance Tests
 These tests test the system **as a whole**, so they are located in the `/testing` folder.
 
-For more information, go to the [Playwright Guide](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Guides#setup-guides)
+For more information, go to the [GitHub Wiki Playwright Guide](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Guides#setting-up--using-playwright)
 
 #### Smoke Tests
 - If running **local**, go into the `testing` directory and the `smoke-test` directory and run `npx playwright test`. It will run all smoke tests
