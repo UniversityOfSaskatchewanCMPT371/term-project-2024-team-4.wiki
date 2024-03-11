@@ -96,11 +96,11 @@ For Backend, we are using **Jest/Supertest** for automated unit/integration test
 - Integration tests **must** end with ".integ.test"
 
 #### Frontend
-- If running **local**, `cd` into the `backend` directory.
+- If running **local**, `cd` into the `frontend` directory.
 - If running **dockerized**, go into the service container using `docker-compose exec backend bash`.
 
 #### Backend
-- If running **local**, `cd` into the `frontend` directory.
+- If running **local**, `cd` into the `backend` directory.
 - If running **dockerized**, go into the service container using `docker-compose exec frontend bash`
 
 #### Testing Scripts
