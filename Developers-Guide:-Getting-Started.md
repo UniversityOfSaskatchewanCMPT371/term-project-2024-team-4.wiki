@@ -97,11 +97,11 @@ For Backend, we are using **Jest/Supertest** for automated unit/integration test
 
 #### Frontend
 - If running **local**, `cd` into the `frontend` directory.
-- If running **dockerized**, go into the service container using `docker-compose exec backend bash`.
+- If running **dockerized**, go into the service container using `docker-compose exec frontend bash`.
 
 #### Backend
 - If running **local**, `cd` into the `backend` directory.
-- If running **dockerized**, go into the service container using `docker-compose exec frontend bash`
+- If running **dockerized**, go into the service container using `docker-compose exec backend bash`
 
 #### Testing Scripts
 - `npm run test`: Will run all tests with ending file name: "test.js"
