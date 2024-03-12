@@ -17,4 +17,9 @@ As mentioned above, the Data management page will be used by admin, to determine
 - Problem with this: User might forget that they created a specific value already (for lets say Period) but they set its visibility to false. Now if they create a new Period but with the same value - we will have duplication of data. 
   - Possible Solution: Checks for duplicated data - check the database first if there exists a value already or not to reduce data duplication. (These checks can be made such that the casing of the string doesn't matter - check for the lower case of both of these values)
 
-[More Questions can be created here]
+
+### 3. Name of the projectile point?
+Each projectile point should be named as "<Site_Name> <Id_of_Projectile_Point>"
+
+
+### 4. 
