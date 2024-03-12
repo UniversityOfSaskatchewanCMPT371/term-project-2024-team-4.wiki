@@ -1,11 +1,11 @@
 
-# Required Test Documents
+# Required Test Documentation
 
 ## Test Plan
 
-[Test Plan Template](https://docs.google.com/document/d/1TEVWdrYvaaKoGu-mBLSwY3egU8h5H1-N7ipdmz08HA4/edit?usp=sharing)
-
 This document serves as a road map for the testing process of a specific feature. It outlines the objectives, approach, tools and test cases necessary for the quality and functionality of a feature.
+
+[Test Plan Template](https://docs.google.com/document/d/1TEVWdrYvaaKoGu-mBLSwY3egU8h5H1-N7ipdmz08HA4/edit?usp=sharing)
 
 ### Main Sections
 
@@ -17,9 +17,9 @@ This document serves as a road map for the testing process of a specific feature
 
 ## Test/Feature Report
 
-[Test Report Template](https://docs.google.com/spreadsheets/d/1tUbMvnsFDQoBBc9V2oTVNZ6qbNxxiuDXqvVFG2rpI8M/edit?usp=sharing)
-
 This document serves as the location for tests conducted and their outcomes, along with comments detailing any observations or issues made. This helps to maintain transparency and accountability during testing.
+
+[Test Report Template](https://docs.google.com/spreadsheets/d/1tUbMvnsFDQoBBc9V2oTVNZ6qbNxxiuDXqvVFG2rpI8M/edit?usp=sharing)
 
 **Comments are required**
 
@@ -32,7 +32,10 @@ This document serves as the location for tests conducted and their outcomes, alo
 
 This document is used to ensure that our project adheres to coding standards and follows the best practices for version control
 
-## Flow of Testing Process
+## Testing Process
+
+
+![Flow of Testing Process](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/136560369/2c9e3960-28af-4699-98a0-62180ebeda1e)
 
 
 
