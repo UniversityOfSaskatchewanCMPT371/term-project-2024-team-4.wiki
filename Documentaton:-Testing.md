@@ -15,6 +15,8 @@ This document serves as a road map for the testing process of a specific feature
 
 * **Test Cases** section outlines the location of your test cases, specifying where they can be found such as in a test report or specific feature test suite.
 
+Should be named: 1D3-TestPlan-Feature[*].pdf
+
 ## Test/Feature Report
 
 This document serves as the location for tests conducted and their outcomes, along with comments detailing any observations or issues made. This helps to maintain transparency and accountability during testing.
@@ -23,8 +25,11 @@ This document serves as the location for tests conducted and their outcomes, alo
 
 **Comments are required**
 
+Should be named: 1D3-TestReport-Feature[*].pdf
+
 ## Bug/Defect Report
 
+Should be named: 1D3-BugReport-Feature[*].pdf
 
 ## Code Inspection Checklist
 
@@ -32,6 +37,7 @@ This document serves as the location for tests conducted and their outcomes, alo
 
 This document is used to ensure that our project adheres to coding standards and follows the best practices for version control
 
+Should be named: 1D3-CodeInspectionChecklist-Feature[*].pdf
 ## Testing Process
 
 
