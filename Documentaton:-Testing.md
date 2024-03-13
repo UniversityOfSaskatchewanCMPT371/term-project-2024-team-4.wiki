@@ -44,4 +44,12 @@ Should be named: 1D3-CodeInspectionChecklist-Feature[*].pdf
 ![Flow of Testing Process](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/136560369/2c9e3960-28af-4699-98a0-62180ebeda1e)
 
 
+## Writing Tests
+
+### Jest
+
+### Vitest 
+
+### Playwright
+
 
