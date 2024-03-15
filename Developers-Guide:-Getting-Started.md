@@ -43,8 +43,8 @@ Follow these steps to get your development environment set up:
 
 ## Configuration
 
-### Local Configuration
-1. Set up PostgreSQL
+### Configuration
+1. Set up PostgreSQL (only for Local)
 - Install [PostgreSQL](https://www.postgresql.org/download/) on your local machine and create a user and the database you would like to use.
 - Make sure the user you would like to use has the necessary permissions. A superuser would work best.
 2. Environment Configuration
@@ -53,11 +53,12 @@ Follow these steps to get your development environment set up:
    DB_DIALECT=postgres
    DB_NAME=your_database_name
    DB_USER=your_username
-   DB_PASS=your_username
+   DB_PASS=your_password
+   POSTGRES_PASSWORD=same_as_DB_PASS
    DB_HOST=localhost
+   JWT_SECRET=your_secret
 
-### Dockerized Configuration
-**Useful Docker Commands**
+### Useful Docker Commands
 - `docker-compose build {--no-cache (does not reuse cache)} {service-name (builds specific service)}`: Builds the container
 - `docker-compose up {--build (builds before starting)} {-d (detach from container console)}`: Starts all containers
 - `docker-compose down`: Stops all containers
