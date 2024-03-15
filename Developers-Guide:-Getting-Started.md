@@ -51,10 +51,10 @@ Follow these steps to get your development environment set up:
 - Create a `.env` file in the backend root directory with the necessary environment variables
    ```makefile
    DB_DIALECT=postgres
-   DB_NAME=your_database_name
-   DB_USER=your_username
+   DB_NAME=my_database
+   DB_USER=postgres
    DB_PASS=your_password
-   POSTGRES_PASSWORD=same_as_DB_PASS
+   POSTGRES_PASSWORD=your_password
    DB_HOST=localhost
    JWT_SECRET=your_secret
 
