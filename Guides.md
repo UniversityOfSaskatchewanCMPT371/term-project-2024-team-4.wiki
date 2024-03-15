@@ -95,7 +95,7 @@ Additionally, PGAdmin4 can be accessed at `http://localhost:5050`. Instructions 
 4. Head to "Connection" tab and find the "Host name/address" through the terminal using this script:
    ```docker
    docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' term-project-2024-team-4-postgres-1
-5. Enter database, username, and password specified in `docker-compose.yaml`. Default is db: `postgres`, username: `postgres`, and password: `mypassword`
+5. Enter database, username, and password specified in your `.env` file. Default is db: `postgres`, username: `postgres`, and password: `your_password`
 6. Connect and should be able to access "my_database" with pre-generated schemas
 
 
