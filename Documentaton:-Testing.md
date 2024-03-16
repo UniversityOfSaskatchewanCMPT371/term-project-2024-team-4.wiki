@@ -3,7 +3,7 @@
 
 ## Test Plan
 
-This document serves as a road map for the testing process of a specific feature. It outlines the objectives, approach, tools and test cases necessary for the quality and functionality of a feature.
+* This document serves as a road map for the testing process of a specific feature. It outlines the objectives, approach, tools and test cases necessary for the quality and functionality of a feature.
 
 [Test Plan Template](https://docs.google.com/document/d/1TEVWdrYvaaKoGu-mBLSwY3egU8h5H1-N7ipdmz08HA4/edit?usp=sharing)
 
@@ -15,17 +15,15 @@ This document serves as a road map for the testing process of a specific feature
 
 * **Test Cases** section outlines the location of your test cases, specifying where they can be found such as in a test report or specific feature test suite.
 
-Should be named: 1D3-TestPlan-Feature[*].pdf
+**Should be named: 1D3-TestPlan-Feature[*].pdf**
 
 ## Test/Feature Report
 
-This document serves as the location for tests conducted and their outcomes, along with comments detailing any observations or issues made. This helps to maintain transparency and accountability during testing.
+* This document serves as the location for tests conducted and their outcomes, along with comments detailing any observations or issues made. This helps to maintain transparency and accountability during testing.
 
 [Test Report Template](https://docs.google.com/spreadsheets/d/1tUbMvnsFDQoBBc9V2oTVNZ6qbNxxiuDXqvVFG2rpI8M/edit?usp=sharing)
 
-**Comments are required**
-
-Should be named: 1D3-TestReport-Feature[*].pdf
+**Should be named: 1D3-TestReport-Feature[*].pdf**
 
 ## Bug/Defect Report
 
@@ -48,7 +46,13 @@ Should be named: 1D3-CodeInspectionChecklist-Feature[*].pdf
 
 ### Jest
 
+
 ### Vitest 
+
+
+Resources
+
+- [testing-library docs](https://testing-library.com/docs/)
 
 ### Playwright
 
