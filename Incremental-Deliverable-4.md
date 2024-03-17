@@ -17,6 +17,8 @@
 
 
 ## Meeting Logs for ID4
+[Meeting logs ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628389/Meeting.logs.ID4.pdf)
+
 
 ## Diagrams
 User flow diagram shows the breakdown of Login, Create a site, Create a Projectile Point, Settings, Aggregated Statistics, and Export by making the use of UI design pages. [User flow Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628204/User.flow.Diagram.pdf)
