@@ -43,5 +43,16 @@ User flow diagram shows the breakdown of Login, Create a site, Create a Projecti
 ### Feature 3: Adding and modifying projectile point data in the catalogue
 
 ### Feature 4: Aggregated Statistics Generator 
+**Feature Developer:** Adam
+
+**Assigned Tester:** Brayden
+
+**Code Inspection:** 
+
+**Test Plan:** [ID4 - Feature 4 - Testing Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628564/ID4.-.Feature.3.-.Testing.Plan.pdf)
+
+**Test Report:** [ID4 - Feature 4 - Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628565/ID4.-.Feature.3.-.Testing.Report.-.Sheet1.pdf)
+
+
 
 ### Feature 7: Data management for Pre-populated data
