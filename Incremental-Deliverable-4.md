@@ -17,8 +17,12 @@
 
 
 ## Meeting Logs for ID4
-[Meeting logs ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628389/Meeting.logs.ID4.pdf)
+- The meeting logs for this ID shows the time and date of all the meetings that took place along with the attendees. 
+- It also highlights the topics we talked about in the meetings. 
+- I've (Nisarg) added colour code for each type of meeting to make it easier to read and identify. 
+- [Meeting logs ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628389/Meeting.logs.ID4.pdf)
 
+- Team members also had many **issue fixing and code along meets** which are **not** mentioned in this document, but can be found in the activity logs of each team members. 
 
 ## Diagrams
 User flow diagram shows the breakdown of Login, Create a site, Create a Projectile Point, Settings, Aggregated Statistics, and Export by making the use of UI design pages. [User flow Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628204/User.flow.Diagram.pdf)
