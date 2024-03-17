@@ -7,11 +7,20 @@
 * Test Team Members: Dhruv Prakashbhai Chaudhari, Brayden Johnstone, Utsav Rajeshkumar Golakiya, Jeffrey
 * Risk Officers: Dhruv Prakashbhai Chaudhari, Fumise Adebowale (shadow), Kelly Neuda (shadow)
 * Build Master: John Lecegues, Danielle Powell (shadow)
-* Triage Team: Dhruv Prakashbhai Chaudhari, Jorden Whitenect
+* Triage Team: Jorden Whitenect, Brayden, John
+
+## Updated Requirements document
+- The updated requirements document shows the breakdown of each feature with a description about that feature. 
+- The feature "Adding and modifying projectile point data in the catalogue" was broken down into two features for better understanding, i.e., "Adding and modifying  a site to the catalogue." and "Adding and modifying projectile point data in the catalogue". 
+- Made minor changes in few requirements for better understanding and readability.
+[Updated Requirements.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628209/Updated.Requirements.pdf)
+
 
 ## Meeting Logs for ID4
 
 ## Diagrams
+User flow diagram shows the breakdown of Login, Create a site, Create a Projectile Point, Settings, Aggregated Statistics, and Export by making the use of UI design pages. [User flow Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628204/User.flow.Diagram.pdf)
+
 
 ## Formal Inspection Reports
 
@@ -21,10 +30,12 @@
 
 ## Test and Development Reports
 
-### Feature 1: User Story 1 - Admin Login
+### Feature 1: Admin Login
 
-### Feature 2: User Story 2 - Adding and modifying projectile point data in the catalog
+### Feature 2: Adding and modifying sites in the catalogue
 
-### Feature 3: User Story 3 - Aggregated Statistics Generator 
+### Feature 3: Adding and modifying projectile point data in the catalogue
 
-### Feature 6: User Story 6 - Data management for Pre-populated data
+### Feature 4: Aggregated Statistics Generator 
+
+### Feature 7: Data management for Pre-populated data
