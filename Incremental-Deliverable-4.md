@@ -44,6 +44,7 @@ User flow diagram shows the breakdown of Login, Create a site, Create a Projecti
 
 ### Feature 4: Aggregated Statistics Generator 
 **Feature Developer:** Adam
+
 **Feature Report:** [ID4 feature report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628681/ID4.feature.report.pdf)
 
 
