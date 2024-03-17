@@ -27,6 +27,8 @@
 ## Diagrams
 User flow diagram shows the breakdown of Login, Create a site, Create a Projectile Point, Settings, Aggregated Statistics, and Export by making the use of UI design pages. [User flow Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628204/User.flow.Diagram.pdf)
 
+Recreated Class Diagrams - [Frontend](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/ce155d56-2726-4c4d-8580-d36dd06bd11d) & [Backend](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/c520ab0c-a015-45f9-8220-7e17202329d1)
+
 
 ## Formal Inspection Reports
 
