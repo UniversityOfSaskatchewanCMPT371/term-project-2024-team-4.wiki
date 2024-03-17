@@ -47,7 +47,8 @@ User flow diagram shows the breakdown of Login, Create a site, Create a Projecti
 
 **Assigned Tester:** Brayden
 
-**Code Inspection:** 
+**Code Inspection:** [ID4 Feature 4 Code Inspection.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628599/ID4.Feature.4.Code.Inspection.-.Sheet1.pdf)
+
 
 **Test Plan:** [ID4 - Feature 4 - Testing Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628564/ID4.-.Feature.3.-.Testing.Plan.pdf)
 
