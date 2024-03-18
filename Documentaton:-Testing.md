@@ -1,13 +1,13 @@
 
 # Required Test Documentation
 
-## Test Plan
+### Test Plan
 
 * This document serves as a road map for the testing process of a specific feature. It outlines the objectives, approach, tools and test cases necessary for the quality and functionality of a feature.
 
-[Test Plan Template](https://docs.google.com/document/d/1TEVWdrYvaaKoGu-mBLSwY3egU8h5H1-N7ipdmz08HA4/edit?usp=sharing)
+* [Test Plan Template](https://docs.google.com/document/d/1TEVWdrYvaaKoGu-mBLSwY3egU8h5H1-N7ipdmz08HA4/edit?usp=sharing)
 
-### Main Sections
+**Main Sections**
 
 * **Features to be Tested** section details the specific aspects of the feature that will be tested
 
@@ -17,7 +17,7 @@
 
 **Should be named: 1D3-TestPlan-Feature[*].pdf**
 
-## Test/Feature Report
+### Test/Feature Report
 
 * This document serves as the location for tests conducted and their outcomes, along with comments detailing any observations or issues made. This helps to maintain transparency and accountability during testing.
 
@@ -26,6 +26,8 @@
 **Should be named: 1D3-TestReport-Feature[*].pdf**
 
 ## Bug/Defect Report
+
+* [Defect Report Template](https://docs.google.com/document/d/1TmB738W7emuAaUKC_-8MpF7iWLKogYCTffyQ-ibMCXk/edit#heading=h.43qfd4odxl3e)
 
 Should be named: 1D3-BugReport-Feature[*].pdf
 
@@ -44,10 +46,9 @@ Should be named: 1D3-CodeInspectionChecklist-Feature[*].pdf
 
 ## Writing Tests
 
-### Jest
+Jest Unit Tests
 
-
-### Vitest 
+[More detailed unit testing](https://semaphoreci.com/blog/unit-tests-nodejs-jest)
 
 
 Resources
