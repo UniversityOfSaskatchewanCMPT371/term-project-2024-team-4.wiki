@@ -118,9 +118,9 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 
 ### Feature 7: Data management for Pre-populated data
 
-**Feature Developer:**
+**Feature Developer:**Kelly, Jewel & Jorden
 
-**Feature Report:**
+**Feature Report:**[Feature Report for projectile Branch - ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14629665/Feature.Report.for.projectile.Branch.-.ID4.pdf)
 
 **Assigned Tester:** Jeffrey
 
