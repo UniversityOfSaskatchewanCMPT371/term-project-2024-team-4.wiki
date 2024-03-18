@@ -127,6 +127,8 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 **Assigned Tester:** Jeffrey
 
 **Code Inspection:**
+[Code Inspection Checklist.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14631160/Code.Inspection.Checklist.pdf)
+
 
 **Test Plan:**
 [Test Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630997/Test.Plan.pdf)
