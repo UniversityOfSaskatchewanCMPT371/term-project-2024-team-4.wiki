@@ -23,8 +23,7 @@
 - [Meeting logs ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628389/Meeting.logs.ID4.pdf)
 
 - Team members also had many **issue fixing and code along meets** which are **not** mentioned in this document, but can be found in the activity logs of each team members. 
-## Triage
-Triage Report: [ID4 - Triage Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630506/ID4.-.Triage.Report.pdf)
+
 
 ## Diagrams
 User flow diagram shows the breakdown of Login, Create a site, Create a Projectile Point, Settings, Aggregated Statistics, and Export by making the use of UI design pages. [User flow Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628204/User.flow.Diagram.pdf)
@@ -37,6 +36,8 @@ Recreated Class Diagrams - [Frontend](https://github.com/UniversityOfSaskatchewa
 ## Risk Report
 [Risk Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630319/Risk.Report.pdf)
 
+## Triage
+Triage Report: [ID4 - Triage Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630506/ID4.-.Triage.Report.pdf)
 
 ## Activity Log
 
