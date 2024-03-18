@@ -38,7 +38,17 @@ Recreated Class Diagrams - [Frontend](https://github.com/UniversityOfSaskatchewa
 
 ## Test and Development Reports
 
-### Feature 1: Admin Login
+### Feature 1: Admin Login Issue #92 & Security Patches from ID3
+**Feature Developer:** John
+
+**Feature Report:** [Feature Report for Login Branch - ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14629978/Feature.Report.Template.ID4.-.John.Lecegues.pdf)
+
+**Assigned Tester**: Dhruv
+
+**Code Inspection:**
+
+**Test Plan**: 
+
 
 ### Feature 2: Adding and modifying sites in the catalogue
 **Feature Developer:** Kelly, Jewel & Jorden
