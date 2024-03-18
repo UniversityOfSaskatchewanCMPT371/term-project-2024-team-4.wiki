@@ -39,7 +39,7 @@ Recreated Class Diagrams - [Frontend](https://github.com/UniversityOfSaskatchewa
 ## Triage
 Triage Report: [ID4 - Triage Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630506/ID4.-.Triage.Report.pdf)
 
-### Plan for ID5
+## Plan for ID5
 This document states a detailed plan for the ID5. The leads will be meeting on Monday to prioritize the backlog and assign tasks to the team members. More discussion on the scope of project (what all we can get done to meet a well tested and optimized software ready for our stakeholders.)
 - [Plan for ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630573/Plan.for.ID5.pdf)
 
