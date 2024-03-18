@@ -86,9 +86,9 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 **Testing Documents by Jeffrey:**
 * Code Inspection: [Code_Inspection.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14642363/Code_Inspection.pdf)
 * Test Plan: [Test Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630997/Test.Plan.pdf)
-* Test Report: 1. [Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14642381/Testing.Report.pdf)
-
-2. [Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14631004/Testing.Report.pdf)
+* Test Report: 
+  1. [Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14642381/Testing.Report.pdf)
+  2. [Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14631004/Testing.Report.pdf)
 
 
 ### Feature 4: Aggregated Statistics Generator 
