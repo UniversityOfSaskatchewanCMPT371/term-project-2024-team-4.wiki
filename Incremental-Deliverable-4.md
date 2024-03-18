@@ -58,8 +58,9 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 **Code Inspection:** [Code Inspection.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630335/Code.Inspection.pdf)
 
 
-**Test Plan**: [Test Plan feature Login.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630337/Test.Plan.feature.Login.pdf)
+**Test Plan**: [Test Plan feature Login.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630337/Test.Plan.featu
 
+**Test Report**: [Testing Report feature login.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630624/Testing.Report.feature.login.pdf)
 
 ### Feature 2: Adding and modifying sites in the catalogue
 **Feature Developer:** Kelly, Jewel & Jorden
