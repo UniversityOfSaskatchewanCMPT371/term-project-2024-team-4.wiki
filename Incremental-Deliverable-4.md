@@ -47,6 +47,8 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 
 
 ## Activity Log
+- This file contains the combined activity logs of team members (submitted at 10:20 PM)[Activity Logs ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630872/Activity.Logs.ID4.pdf)
+- This file contains a breakdown of each team's hours, comparison of each member's hours and a chart showing the same: [Overview.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630873/Overview.pdf)
 
 ## Test and Development Reports
 
