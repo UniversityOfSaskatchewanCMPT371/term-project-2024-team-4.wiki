@@ -64,8 +64,7 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 
 **Test Report**: [Testing Report feature login.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630633/Testing.Report.feature.login.pdf)
 
-
-
+**Traceability Matrix:** [Traceability Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630765/Traceability.Matrix.pdf)
 
 ### Feature 2: Adding and modifying Projectile Points
 
