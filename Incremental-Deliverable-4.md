@@ -47,9 +47,10 @@ Recreated Class Diagrams - [Frontend](https://github.com/UniversityOfSaskatchewa
 
 **Assigned Tester**: Dhruv
 
-**Code Inspection:**
+**Code Inspection:** [Code Inspection.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630335/Code.Inspection.pdf)
 
-**Test Plan**: 
+
+**Test Plan**: [Test Plan feature Login.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630337/Test.Plan.feature.Login.pdf)
 
 
 ### Feature 2: Adding and modifying sites in the catalogue
