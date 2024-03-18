@@ -33,6 +33,8 @@ Recreated Class Diagrams - [Frontend](https://github.com/UniversityOfSaskatchewa
 ## Formal Inspection Reports
 
 ## Risk Report
+[Risk Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630319/Risk.Report.pdf)
+
 
 ## Activity Log
 
