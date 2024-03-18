@@ -67,14 +67,14 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 
 
 
-### Feature 2: Adding and modifying
+### Feature 2: Adding and modifying Projectile Points
 
  sites in the catalogue
 **Feature Developer:** Kelly, Jewel & Jorden
 
 **Feature Report:** [Feature Report for projectile Branch - ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14629665/Feature.Report.for.projectile.Branch.-.ID4.pdf)
 
-**Assigned Tester:**
+**Assigned Tester:** Utsav
 
 **Code Inspection:**
 
@@ -87,7 +87,7 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 
 **Feature Report:**[Feature Report for projectile Branch - ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14629665/Feature.Report.for.projectile.Branch.-.ID4.pdf)
 
-**Assigned Tester:**
+**Assigned Tester:** Utsav
 
 **Code Inspection:**
 
