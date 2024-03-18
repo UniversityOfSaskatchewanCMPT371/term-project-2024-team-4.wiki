@@ -127,5 +127,9 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 **Code Inspection:**
 
 **Test Plan:**
+[Test Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630997/Test.Plan.pdf)
 
 **Test Report:**
+[Testing Report table.xlsx.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14631003/Testing.Report.table.xlsx.pdf)
+
+[Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14631004/Testing.Report.pdf)
