@@ -112,7 +112,7 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 **Code Inspection:** [ID4 - Feature 4 - Code Inspection.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628599/ID4.Feature.4.Code.Inspection.-.Sheet1.pdf)
 
 **Traceability Matrix:** 
-[ID$ - Feature 4 - Traceability Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630598/Feature.4.Traceability.Matrix.-.Sheet1.pdf)
+[ID4 - Feature 4 - Traceability Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630598/Feature.4.Traceability.Matrix.-.Sheet1.pdf)
 
 
 **Test Plan:** [ID4 - Feature 4 - Testing Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628564/ID4.-.Feature.3.-.Testing.Plan.pdf)
