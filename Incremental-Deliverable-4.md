@@ -69,37 +69,27 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 
 **Traceability Matrix:** [Traceability Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630765/Traceability.Matrix.pdf)
 
-### Feature 2: Adding and modifying Projectile Points
-
- sites in the catalogue
+### Feature 2 and 3: Adding and modifying Sites and Projectile Points in the Catalogue:
 **Feature Developer:** Kelly, Jewel & Jorden
 
 **Feature Report:** [Feature Report for projectile Branch - ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14629665/Feature.Report.for.projectile.Branch.-.ID4.pdf)
 
-**Assigned Tester:** Utsav
+**Testers:** Utsav and Jeffrey
 
-**Code Inspection:**[Code Inspection](https://docs.google.com/document/d/142G87ZsRNc_UTq8H-KzqhhUPhb94QXge/edit)
-
-**Test Plan:** [Test Plan](https://docs.google.com/document/d/1rFYJlOQLLYy0aqZEKhOvOVacaXf-ms5NLpzmga4VknY/edit#heading=h.ho7nkawiaadz)
-
-**Test Report:** [Test Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14641661/Test.Report.pdf)
-
-
-**Traceability Matrix:**[Traceability Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14641664/Traceability.Matrix.pdf)
+**Testing Documents by Utsav:**
+* Test Plan: [Testing_Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14642095/Testing_Plan.pdf)
+* Test Report: [Test_Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14642097/Test_Report.pdf)
+* Traceability Matrix:  [Traceability_Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14642099/Traceability_Matrix.pdf)
+* Code inspection checklist:  [Code_Inspection.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14642101/Code_Inspection.pdf)
 
 
-### Feature 3: Adding and modifying projectile point data in the catalogue
-**Feature Developer:** Kelly, Jewel & Jorden 
+**Testing Documents by Jeffrey:**
+* Code Inspection: [Code_Inspection.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14642363/Code_Inspection.pdf)
+* Test Plan: [Test Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630997/Test.Plan.pdf)
+* Test Report: [Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14642381/Testing.Report.pdf)
 
-**Feature Report:**[Feature Report for projectile Branch - ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14629665/Feature.Report.for.projectile.Branch.-.ID4.pdf)
+[Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14631004/Testing.Report.pdf)
 
-**Assigned Tester:** Utsav
-
-**Code Inspection:**
-
-**Test Plan:**
-
-**Test Report:**
 
 ### Feature 4: Aggregated Statistics Generator 
 **Feature Developer:** Adam
@@ -120,23 +110,3 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 **Test Report:** [ID4 - Feature 4 - Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14628565/ID4.-.Feature.3.-.Testing.Report.-.Sheet1.pdf)
 
 
-
-### Feature 7: Data management for Pre-populated data
-
-**Feature Developer:**Kelly, Jewel & Jorden
-
-**Feature Report:**[Feature Report for projectile Branch - ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14629665/Feature.Report.for.projectile.Branch.-.ID4.pdf)
-
-**Assigned Tester:** Jeffrey
-
-**Code Inspection:**
-[Code Inspection Checklist.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14631160/Code.Inspection.Checklist.pdf)
-
-
-**Test Plan:**
-[Test Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630997/Test.Plan.pdf)
-
-**Test Report:**
-[Testing Report table.xlsx.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14631003/Testing.Report.table.xlsx.pdf)
-
-[Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14631004/Testing.Report.pdf)
