@@ -66,6 +66,7 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 
 **Test Report**: [Testing Report feature login.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630633/Testing.Report.feature.login.pdf)
 
+
 **Traceability Matrix:** [Traceability Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14630765/Traceability.Matrix.pdf)
 
 ### Feature 2: Adding and modifying Projectile Points
@@ -81,9 +82,11 @@ This document states a detailed plan for the ID5. The leads will be meeting on M
 
 **Test Plan:** [Test Plan](https://docs.google.com/document/d/1rFYJlOQLLYy0aqZEKhOvOVacaXf-ms5NLpzmga4VknY/edit#heading=h.ho7nkawiaadz)
 
-**Test Report:** [Test Report](https://drive.google.com/drive/folders/1E3UW9sb8_M4a0JjHICFNa32Tpw8SxRJZ)
+**Test Report:** [Test Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14641661/Test.Report.pdf)
 
-**Traceability Matrix:**[Traceability Matrix](https://drive.google.com/drive/folders/1E3UW9sb8_M4a0JjHICFNa32Tpw8SxRJZ)
+
+**Traceability Matrix:**[Traceability Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14641664/Traceability.Matrix.pdf)
+
 
 ### Feature 3: Adding and modifying projectile point data in the catalogue
 **Feature Developer:** Kelly, Jewel & Jorden 
