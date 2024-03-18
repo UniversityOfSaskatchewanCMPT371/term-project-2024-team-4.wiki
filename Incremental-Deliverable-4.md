@@ -41,8 +41,30 @@ Recreated Class Diagrams - [Frontend](https://github.com/UniversityOfSaskatchewa
 ### Feature 1: Admin Login
 
 ### Feature 2: Adding and modifying sites in the catalogue
+**Feature Developer:** Kelly, Jewel & Jorden
+
+**Feature Report:** [Feature Report for projectile Branch - ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14629665/Feature.Report.for.projectile.Branch.-.ID4.pdf)
+
+**Assigned Tester:**
+
+**Code Inspection:**
+
+**Test Plan:**
+
+**Test Report:**
 
 ### Feature 3: Adding and modifying projectile point data in the catalogue
+**Feature Developer:** Kelly, Jewel & Jorden 
+
+**Feature Report:**[Feature Report for projectile Branch - ID4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14629665/Feature.Report.for.projectile.Branch.-.ID4.pdf)
+
+**Assigned Tester:**
+
+**Code Inspection:**
+
+**Test Plan:**
+
+**Test Report:**
 
 ### Feature 4: Aggregated Statistics Generator 
 **Feature Developer:** Adam
