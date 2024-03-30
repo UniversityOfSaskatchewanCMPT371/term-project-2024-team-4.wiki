@@ -72,9 +72,12 @@ Follow these steps to get your development environment set up:
    ```
 - Create a `.env` file in the **frontend** root directory with the necessary environment variables
   ```makefile
-  # Tester Credentials
-  TEST_USERNAME=tester
-  TESTER_PASSWORD=tester
+  # Credentials (from backend .env file)
+  VITE_TEST_USERNAME=tester 
+  VITE_TEST_PASSWORD=tester
+
+  # Client
+  VITE_API_URL=http://127.0.0.1:3000
   ```
 
 ### Useful Docker Commands
