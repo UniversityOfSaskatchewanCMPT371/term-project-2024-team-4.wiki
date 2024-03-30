@@ -48,15 +48,34 @@ Follow these steps to get your development environment set up:
 - Install [PostgreSQL](https://www.postgresql.org/download/) on your local machine and create a user and the database you would like to use.
 - Make sure the user you would like to use has the necessary permissions. A superuser would work best.
 2. Environment Configuration
-- Create a `.env` file in the backend root directory with the necessary environment variables
+- Create a `.env` file in the **backend** root directory with the necessary environment variables
    ```makefile
-   DB_DIALECT=postgres
-   DB_NAME=my_database
-   DB_USER=postgres
-   DB_PASS=your_password
-   POSTGRES_PASSWORD=your_password
-   DB_HOST=localhost
-   JWT_SECRET=your_secret
+  # Database Variables
+  DB_DIALECT=postgres
+  DB_NAME=my_database
+  DB_USER=postgres
+  DB_PASS=my_password
+  POSTGRES_PASSWORD=my_password
+  DB_HOST=localhost
+
+  # User Variables
+  DEFAULT_USERNAME=admin
+  DEFAULT_PASSWORD=admin
+  JWT_SECRET=your_secret
+
+  # Environment
+  NODE_ENV=development
+
+  # Testing
+  TEST_USERNAME=tester
+  TEST_PASSWORD=tester
+   ```
+- Create a `.env` file in the **frontend** root directory with the necessary environment variables
+  ```makefile
+  # Tester Credentials
+  TEST_USERNAME=tester
+  TESTER_PASSWORD=tester
+  ```
 
 ### Useful Docker Commands
 - `docker-compose build {--no-cache (does not reuse cache)} {service-name (builds specific service)}`: Builds the container
