@@ -134,6 +134,9 @@ For Backend, we are using **Jest/Supertest** for automated unit/integration test
 ### End-to-End (Playwright), Smoke Tests, System Tests, Load Tests, Performance Tests
 These tests test the system **as a whole**, so they are located in the `/testing` folder.
 
+#### Stress test
+- If running **dockerized**, go into the service container using `docker-compose exec frontend bash` and use the commands "chmod +x stress-test.sh" and "./stress-test.sh" respectively.
+
 For more information, go to the [GitHub Wiki Playwright Guide](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/wiki/Guides#setting-up--using-playwright)
 
 #### Smoke Tests
