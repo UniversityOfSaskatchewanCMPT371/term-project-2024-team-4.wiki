@@ -26,11 +26,11 @@
 * [Formal_Inspection_entityts.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862428/Formal_Inspection_entityts.pdf)
 * [Formal_Inspection-sites.js.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862429/Formal_Inspection-sites.js.pdf)
 
-# Risk
+# Risk Report
 
-# Triage
+# Triage Report
 
-# Activity Log
+# Activity Logs
 
 # Development Update
 
