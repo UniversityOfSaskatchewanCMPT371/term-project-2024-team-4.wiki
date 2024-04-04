@@ -16,6 +16,15 @@
 
 
 # Formal Inspection Documents
+* We did multiple formal inspections for this ID (as being the last ID, we wanted to do formal Inspection for one artifact from each team member). Here are all the formal inspection documents (conducted during ID5):
+* [Formal Inspection - aggregatedStatisticsController.js.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862409/Formal.Inspection.-.aggregatedStatisticsController.js.pdf)
+* [Formal Inspection - Code Inspection Checklist.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862410/Formal.Inspection.-.Code.Inspection.Checklist.pdf)
+* [Formal Inspection - projectile.integ.test.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862415/Formal.Inspection.-.projectile.integ.test.pdf)
+* [Formal Inspection - site.integ.test.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862421/Formal.Inspection.-.site.integ.test.pdf)
+* [Formal Inspection_ Frontend and Backend Class Diagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862423/Formal.Inspection_.Frontend.and.Backend.Class.Diagram.pdf)
+* [Formal Inspections - StatisticsPage.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862426/Formal.Inspections.-.StatisticsPage.pdf)
+* [Formal_Inspection_entityts.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862428/Formal_Inspection_entityts.pdf)
+* [Formal_Inspection-sites.js.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862429/Formal_Inspection-sites.js.pdf)
 
 # Risk
 
