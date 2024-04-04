@@ -33,6 +33,12 @@
 # Activity Logs
 
 # Development Update
+### Feature 7: Data Management for Pre-populated Data
+**Feature Developer:** Jewel
+
+Dev Report: 
+[Feature Report for Data Management Feature - ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14877884/Feature.Report.for.Data.Management.Feature.-.ID5.pdf)
+
 
 # Test Update
 
