@@ -14,6 +14,10 @@
 * I've (Nisarg) added colour code for each type of meeting to make it easier to read and identify.
 * Team members also had many issue/bug fixing and code along meets which are not mentioned in this document, but can be found in the activity logs of each team members.
 
+# Diagrams
+Class Diagrams - [Frontend](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/66015065-6c07-4ba5-a8e8-d46ea5387c27) & [Backend](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/be45ff6e-1b80-4b27-83aa-3dd3926a39fc)
+
+
 
 # Formal Inspection Documents
 * We did multiple formal inspections for this ID (as being the last ID, we wanted to do formal Inspection for one artifact from each team member). Here are all the formal inspection documents (conducted during ID5):
