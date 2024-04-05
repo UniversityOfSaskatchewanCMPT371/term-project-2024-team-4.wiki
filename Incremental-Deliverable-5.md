@@ -56,6 +56,11 @@ Dev Report:
 Dev Report: 
 [Feature Report for Data Management Feature - ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14877884/Feature.Report.for.Data.Management.Feature.-.ID5.pdf)
 
+### Feature 1: Settings page , photo upload in projectile point and added admin credentials to all the pages
+**Feature Developer:** Dhruv
+
+Dev Report:
+[Feature Report for ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14889920/Feature.Report.for.ID5.pdf)
 
 # Test Update
 
