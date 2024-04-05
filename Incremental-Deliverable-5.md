@@ -31,10 +31,10 @@
 * [Formal_Inspection-sites.js.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14862429/Formal_Inspection-sites.js.pdf)
 
 # Risk Report
-* [Risk Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14889864/Risk.Report.pdf)
+* [Risk Report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14889864/Risk.Report.pdf)
 
 # Triage Report
-* [Triage Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14891499/ID5.-.Triage.Report.pdf)
+* [Triage Report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14891499/ID5.-.Triage.Report.pdf)
 
 # Activity Logs
 
@@ -69,5 +69,6 @@ Dev Report:
 Dev Report: [ID5 Feature Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14891082/ID5.Feature.Report.pdf)
 
 # Test Update
+* [Recovery Test report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14891553/ID5.-.Recovery.Test.pdf)
 
 # Deployment Plan
