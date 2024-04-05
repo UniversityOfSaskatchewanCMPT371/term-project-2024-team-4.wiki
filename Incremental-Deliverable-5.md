@@ -62,6 +62,11 @@ Dev Report:
 Dev Report:
 [Feature Report for ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14889920/Feature.Report.for.ID5.pdf)
 
+### Feature 4: Aggregate Statistics, Additional Pie-charts
+**Feature Developer:** Brayden
+
+Dev Report: [ID5 Feature Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14891082/ID5.Feature.Report.pdf)
+
 # Test Update
 
 # Deployment Plan
