@@ -39,6 +39,12 @@
 Dev Report: 
 [ID5 - Development Report - Feature 2 .pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14880790/ID5.-.Development.Report.-.Feature.2.pdf)
 
+### Feature 3: Adding and Modifying Projectile Point Data in the Catalogue
+**Feature Developer:** Kelly Neuda
+
+Dev Report: 
+[ID5 - Development Report - Feature 3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14880885/ID5.-.Development.Report.-.Feature.3.pdf)
+
 ### Feature 7: Data Management for Pre-populated Data
 **Feature Developer:** Jewel
 
