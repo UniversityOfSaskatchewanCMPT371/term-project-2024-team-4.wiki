@@ -8,6 +8,10 @@
 * Build Master: John Lecegues, Danielle Powell (shadow)
 * Triage Team: Jorden Whitenect, Brayden, John
 
+# Updated Requirements
+[ID5_Updated_Requirements.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892325/ID5_Updated_Requirements.pdf)
+
+
 # Meeting Logs for ID5
 * The meeting logs for this ID shows the time and date of all the meetings that took place along with the attendees.
 * It also highlights the topics we talked about in the meetings.
