@@ -13,6 +13,8 @@
 * It also highlights the topics we talked about in the meetings.
 * I've (Nisarg) added colour code for each type of meeting to make it easier to read and identify.
 * Team members also had many issue/bug fixing and code along meets which are not mentioned in this document, but can be found in the activity logs of each team members.
+* [Meeting Logs ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892293/Meeting.Logs.ID5.pdf)
+
 
 # Project Report
 This project report highlights the developed features and links to important artifacts including diagrams and requirements documents. 
@@ -90,3 +92,7 @@ Dev Report:
 
 
 # Deployment Plan
+* Handing over the project to stakeholder with all the documents.
+* Had a meeting with Stakeholder on Friday 11:30 AM and handed over the project - Gave him access to the repo.
+* No actual deployment as the project is still in development. 
+
