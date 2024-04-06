@@ -81,8 +81,12 @@ Dev Report:
 
 
 # Test Update
+* [ID5 - Test Plan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892056/ID5.-.Test.Plan.pdf)
+
 * [Recovery Test report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14891553/ID5.-.Recovery.Test.pdf)
+
 * [UX Testing Report - ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892032/UX.Testing.Report.-.ID5.pdf)
+
 
 
 # Deployment Plan
