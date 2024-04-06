@@ -75,5 +75,7 @@ Dev Report: [ID5 Feature Report.pdf](https://github.com/UniversityOfSaskatchewan
 
 # Test Update
 * [Recovery Test report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14891553/ID5.-.Recovery.Test.pdf)
+* [UX Testing Report - ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892032/UX.Testing.Report.-.ID5.pdf)
+
 
 # Deployment Plan
