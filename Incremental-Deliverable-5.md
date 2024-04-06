@@ -24,6 +24,9 @@ This project report highlights the developed features and links to important art
 # Diagrams
 * Class Diagrams - [Frontend](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/66015065-6c07-4ba5-a8e8-d46ea5387c27) & [Backend](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/assets/109182186/be45ff6e-1b80-4b27-83aa-3dd3926a39fc)
 
+# Activity Logs
+* Here's the activity log of all team members combined into a pdf: [Activity_Logs_ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892321/Activity_Logs_ID5.pdf)
+* Overview: [Overview.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892322/Overview.pdf)
 
 
 # Formal Inspection Documents
