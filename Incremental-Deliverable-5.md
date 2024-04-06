@@ -73,6 +73,13 @@ Dev Report:
 
 Dev Report: [ID5 Feature Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14891082/ID5.Feature.Report.pdf)
 
+### Feature 8: Search/Sort/
+**Feature Developer:** John
+
+Dev Report: 
+[ID5 Feature Report - Sort Feature.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892035/ID5.Feature.Report.-.Sort.Feature.pdf)
+
+
 # Test Update
 * [Recovery Test report](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14891553/ID5.-.Recovery.Test.pdf)
 * [UX Testing Report - ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892032/UX.Testing.Report.-.ID5.pdf)
