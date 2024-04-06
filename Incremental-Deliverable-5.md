@@ -96,6 +96,9 @@ Dev Report:
 
 * [UX Testing Report - ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892032/UX.Testing.Report.-.ID5.pdf)
 
+* [ID5 - Testing Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-4/files/14892544/ID5.-.Testing.Report.pdf)
+
+
 
 
 # Deployment Plan
